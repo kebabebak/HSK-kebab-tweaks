@@ -75,6 +75,13 @@
   <KebabTweaks.Patch.IdleWorkSearchCooldown>Idle Work Search Cooldown Patch</KebabTweaks.Patch.IdleWorkSearchCooldown>
   <KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>Незанятые пешки снова и снова ищут, чем заняться. Если им нечего делать, игра из-за этого начинает тормозить. Патч заставляет их подождать заданное число тиков (0-100000) и только потом искать снова. Пока они ждут, они ходят по карте. Чем больше число, тем реже такие поиски и тем ровнее идёт игра.</KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>
 
+  <KebabTweaks.Patch.AllowedAreaLock>Allowed Area Lock Patch</KebabTweaks.Patch.AllowedAreaLock>
+  <KebabTweaks.Patch.AllowedAreaLock.Tooltip>Запрещает колонистам прокладывать путь за пределами назначенной зоны. Призыв колониста и нервный срыв по-прежнему позволяют выйти.</KebabTweaks.Patch.AllowedAreaLock.Tooltip>
+  <AllowedAreaLock.FleeAttack>Игнорировать реакции колонистов на угрозу</AllowedAreaLock.FleeAttack>
+  <AllowedAreaLock.FleeAttackTooltip>Любая реакция на угрозу, назначенная колонистам, не позволит выйти из назначенной зоны.</AllowedAreaLock.FleeAttackTooltip>
+  <AllowedAreaLock.Achtung>Учитывать приказы Achtung</AllowedAreaLock.Achtung>
+  <AllowedAreaLock.AchtungTooltip>Пока выполняется принудительный приказ Achtung, колонист может выходить из зоны до конца этого приказа.</AllowedAreaLock.AchtungTooltip>
+
   <KebabTweaks.Patch.ParanoidPerfectionist>Paranoid Perfectionist Patch</KebabTweaks.Patch.ParanoidPerfectionist>
   <KebabTweaks.Patch.ParanoidPerfectionist.Tooltip>Когда одна и та же ошибка повторяется снова и снова, мод, из-за которого она возникает, выключается к следующему запуску. Текущая сессия продолжается. В лог пишется жёлтое предупреждение. Базовая игра, её дополнения, Core SK, Combat Extended, Harmony и HugsLib остаются включены. Одна ошибка или много разных ошибок мод не выключают.</KebabTweaks.Patch.ParanoidPerfectionist.Tooltip>
   <ParanoidPerfectionist.CatchCritical>Отлавливать и отключать критические несовместимости</ParanoidPerfectionist.CatchCritical>
@@ -197,6 +204,26 @@
 
   <KebabTweaks.Patch.HugsLibLogPathFix>Log Copy Fix</KebabTweaks.Patch.HugsLibLogPathFix>
   <KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>Копирование лога игры сообщает, что файл лога не найден, и в буфер ничего не попадает. Фикс копирует лог этой сессии.</KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>
+
+  <KebabTweaks.Patch.WikiRimRecipeCountFix>WikiRim Recipe Count Fix</KebabTweaks.Patch.WikiRimRecipeCountFix>
+  <KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>На страницах рецептов количество прилипает к названию продукта, например стальx1. Фикс ставит пробел перед количеством.</KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>
+
+  <KebabTweaks.Patch.TerrainUnderBuildingsFix>Terrain Under Buildings Fix</KebabTweaks.Patch.TerrainUnderBuildingsFix>
+  <KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>Кисть ландшафта может превратить землю под готовой дверью в мелкую воду, и через такой проём проходят. Кисть не ставит землю, на которой уже стоящая постройка не может стоять.</KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>
+
+  <KebabTweaks.Patch.HandlerFoodDropFix>Handler Food Drop Fix</KebabTweaks.Patch.HandlerFoodDropFix>
+  <KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>Дрессировщик берёт корм и сразу бросает его на ту же клетку, потом берёт снова. Фикс оставляет лишний корм в инвентаре.</KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>
+
+  <KebabTweaks.Patch.RoofDamageAndFireFix>Roof Damage And Fire Fix</KebabTweaks.Patch.RoofDamageAndFireFix>
+  <KebabTweaks.Patch.RoofDamageAndFireFix.Tooltip>При выключенном Enable damage крыша всё равно теряет прочность, и выстрелы всё равно её поджигают. Фикс оставляет прочность крыши. Выключенный Enable roof fires не даёт новому пожару крыши начаться и тушит уже горящий.</KebabTweaks.Patch.RoofDamageAndFireFix.Tooltip>
+  <KebabTweaks.Patch.CraftableArmorsResearchFix>Craftable Armors Research Fix</KebabTweaks.Patch.CraftableArmorsResearchFix>
+  <KebabTweaks.Patch.CraftableArmorsResearchFix.Tooltip>Во вкладке технологий указаны одежда и броня, которые нельзя изготовить, пока HMC craftable all armors выключен. Фикс убирает эти строки.</KebabTweaks.Patch.CraftableArmorsResearchFix.Tooltip>
+  <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix>Skyfaller Open Landing Fix</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix>
+  <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>Капсула, метеорит или обломок, которые садятся на открытое место, больше не ломают соседнюю крышу. Лампы и вещи под ней остаются. То, что садится на крышу, по-прежнему бьёт её.</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>
+  <KebabTweaks.Patch.LoggingWoodLeaveFix>Logging Wood Leave Fix</KebabTweaks.Patch.LoggingWoodLeaveFix>
+  <KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>Лесорубы рубят деревья и уходят без брёвен. Они подбирают брёвна и уносят их.</KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>
+  <KebabTweaks.Patch.ThickRoofRepairFix>Thick Roof Repair Fix</KebabTweaks.Patch.ThickRoofRepairFix>
+  <KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>Колонисты чинят уже целую крышу и стоят на месте. Когда крыша уже починена, они останавливаются. Крышу, которой ещё нужен ремонт, по-прежнему чинят.</KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>
 
   <KebabTweaks.Patch.UfFillExtraIngredientsFix>Fermenter Fill Amounts Fix</KebabTweaks.Patch.UfFillExtraIngredientsFix>
   <KebabTweaks.Patch.UfFillExtraIngredientsFix.Tooltip>Позволяет грузчикам (в том числе грузовому дрону) завершать загрузку ферментера, даже если они могут нести больше, чем нужно заданию. Если включено «Переносить только норму задания», лишнее остаётся в складе, откуда его взяли. Если выключено - лишнее остаётся на земле у ферментера. Без фикса грузчик подходит, ничего не делает и пробует снова.</KebabTweaks.Patch.UfFillExtraIngredientsFix.Tooltip>

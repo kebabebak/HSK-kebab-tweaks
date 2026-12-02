@@ -78,6 +78,13 @@
   <KebabTweaks.Patch.IdleWorkSearchCooldown>Idle Work Search Cooldown Patch</KebabTweaks.Patch.IdleWorkSearchCooldown>
   <KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>Unoccupied pawns keep looking for something to do. When there is nothing for them to do, the game starts to stutter. The patch makes them wait the set number of ticks (0-100000) before they look again. While they wait, they still walk around the map. A longer wait means fewer of these searches and a smoother game.</KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>
 
+  <KebabTweaks.Patch.AllowedAreaLock>Allowed Area Lock Patch</KebabTweaks.Patch.AllowedAreaLock>
+  <KebabTweaks.Patch.AllowedAreaLock.Tooltip>Stops colonists from pathing outside their assigned area. Drafting a colonist and a mental break still let them leave.</KebabTweaks.Patch.AllowedAreaLock.Tooltip>
+  <AllowedAreaLock.FleeAttack>Ignore colonist reactions to threats</AllowedAreaLock.FleeAttack>
+  <AllowedAreaLock.FleeAttackTooltip>Any threat reaction assigned to colonists will not let them leave the assigned area.</AllowedAreaLock.FleeAttackTooltip>
+  <AllowedAreaLock.Achtung>Honor Achtung orders</AllowedAreaLock.Achtung>
+  <AllowedAreaLock.AchtungTooltip>While a forced Achtung order is running, the colonist may leave the area until that order ends.</AllowedAreaLock.AchtungTooltip>
+
   <KebabTweaks.Patch.ParanoidPerfectionist>Paranoid Perfectionist Patch</KebabTweaks.Patch.ParanoidPerfectionist>
   <KebabTweaks.Patch.ParanoidPerfectionist.Tooltip>When the same error is reported again and again, the mod behind it is switched off for the next launch. This session keeps going. A yellow warning is written to the log. The base game, its expansions, Core SK, Combat Extended, Harmony, and HugsLib stay on. A single error, or many different errors, does not switch a mod off.</KebabTweaks.Patch.ParanoidPerfectionist.Tooltip>
   <ParanoidPerfectionist.CatchCritical>Catch and disable critical incompatibilities</ParanoidPerfectionist.CatchCritical>
@@ -209,6 +216,26 @@ If this patch is on, the colonist can leave on their own when all of these are t
 
   <KebabTweaks.Patch.HugsLibLogPathFix>Log Copy Fix</KebabTweaks.Patch.HugsLibLogPathFix>
   <KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>Copying the game log says the log file is missing, and the clipboard stays empty. The fix copies the log from this session.</KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>
+
+  <KebabTweaks.Patch.WikiRimRecipeCountFix>WikiRim Recipe Count Fix</KebabTweaks.Patch.WikiRimRecipeCountFix>
+  <KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>Recipe pages glue the amount to the product name, such as steelx1. This leaves a space before the amount.</KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>
+
+  <KebabTweaks.Patch.TerrainUnderBuildingsFix>Terrain Under Buildings Fix</KebabTweaks.Patch.TerrainUnderBuildingsFix>
+  <KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>A terrain brush can turn the ground under a finished door into shallow water, and people walk through the doorway. The brush will not place ground that a building already there cannot stand on.</KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>
+
+  <KebabTweaks.Patch.HandlerFoodDropFix>Handler Food Drop Fix</KebabTweaks.Patch.HandlerFoodDropFix>
+  <KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>A handler picks up animal food and drops it on the same tile, then picks it up again. The extra food stays in inventory.</KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>
+
+  <KebabTweaks.Patch.RoofDamageAndFireFix>Roof Damage And Fire Fix</KebabTweaks.Patch.RoofDamageAndFireFix>
+  <KebabTweaks.Patch.RoofDamageAndFireFix.Tooltip>Enable damage off still wears a roof down, and shots still set that roof on fire. The roof keeps its hit points. Enable roof fires off stops new roof fires and puts out one that is already burning.</KebabTweaks.Patch.RoofDamageAndFireFix.Tooltip>
+  <KebabTweaks.Patch.CraftableArmorsResearchFix>Craftable Armors Research Fix</KebabTweaks.Patch.CraftableArmorsResearchFix>
+  <KebabTweaks.Patch.CraftableArmorsResearchFix.Tooltip>The research tab lists clothes and armor you cannot make while HMC craftable all armors is off. This removes those lines.</KebabTweaks.Patch.CraftableArmorsResearchFix.Tooltip>
+  <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix>Skyfaller Open Landing Fix</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix>
+  <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>A drop pod, meteorite, or ship chunk that lands in the open no longer breaks the roof next to it. Lamps and items under that roof stay. Something that lands on a roof still hits that roof.</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>
+  <KebabTweaks.Patch.LoggingWoodLeaveFix>Logging Wood Leave Fix</KebabTweaks.Patch.LoggingWoodLeaveFix>
+  <KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>Lumberjacks chop trees and walk off without the logs. They pick the logs up and carry them away.</KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>
+  <KebabTweaks.Patch.ThickRoofRepairFix>Thick Roof Repair Fix</KebabTweaks.Patch.ThickRoofRepairFix>
+  <KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>Colonists keep repairing a roof that is already whole, and stand there. They stop once that roof is fully repaired. A roof that still needs repair is still repaired.</KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>
 
   <KebabTweaks.Patch.BurnWeaponBillFix>Burn Weapon Bill Fix</KebabTweaks.Patch.BurnWeaponBillFix>
   <KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>Burn weapon, burn apparel, and burn drugs bills on a kiln, crematorium, campfire, or burn pit can sit unused even when the items are in storage and the search radius is set. The filter still lists those items. A red ingredient number next to work amount counts warehouse materials and ignores weapons; it does not mean the job cannot start. The fix lets the colonists who already work those buildings take the burn jobs.</KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>
