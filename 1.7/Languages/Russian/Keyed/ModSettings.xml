@@ -210,9 +210,9 @@
   <KebabTweaks.Patch.SoldPawnExitGoodwillFix.Tooltip>Вылеченный пленник, проданный торговцу, всё ещё повышает отношения с фракцией торговца, когда этот караван уходит с карты. Сборщик подати по-прежнему даёт честь за пленника. Этот фикс убирает эту лишнюю прибавку к отношениям. Отпуск пленника по-прежнему повышает отношения с фракцией пленника.</KebabTweaks.Patch.SoldPawnExitGoodwillFix.Tooltip>
 
   <KebabTweaks.Patch.FactionBombardmentOneSideFix>Faction Bombardment One Side</KebabTweaks.Patch.FactionBombardmentOneSideFix>
-  <KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>Точка обстрела фракций или точка их боя может начаться только с одной стороны. Эта сторона зачищает поле и уходит. С этим фиксом пустая сторона добирается из другой группы, которая ещё может появиться, а точка, где сторона всё равно одна, убирается. Лагерь одной фракции не меняется.</KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>
+  <KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>Исправляет ошибку Factional War, когда событие «Фракционная бомбардировка» не могла правильно собрать группы для сражения.</KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>
   <KebabTweaks.Patch.TurretUndraftLastShotFix>Turret Undraft Last Shot Fix</KebabTweaks.Patch.TurretUndraftLastShotFix>
-  <KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>Обитаемое орудие, которое уже целится, не выпускает этот выстрел, когда колонист перестаёт его обслуживать или когда включена «Остановить огонь». Пока за орудием кто-то ещё сидит, выстрел всё равно происходит. Орудие без расчёта не меняется.</KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>
+  <KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>Исправляет ошибку, при которой колонисты могли отправлять дополнительный снаряд при отмене приказа на управление статичным орудием, в том числе игнорируя приказ «Остановить огонь».</KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>
 
   <KebabTweaks.Patch.HugsLibLogPathFix>Log Copy Fix</KebabTweaks.Patch.HugsLibLogPathFix>
   <KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>Копирование лога игры сообщает, что файл лога не найден, и в буфер ничего не попадает. Фикс копирует лог этой сессии.</KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>
@@ -221,21 +221,21 @@
   <KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>На страницах рецептов количество прилипает к названию продукта, например стальx1. Фикс ставит пробел перед количеством.</KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>
 
   <KebabTweaks.Patch.TerrainUnderBuildingsFix>Terrain Under Buildings Fix</KebabTweaks.Patch.TerrainUnderBuildingsFix>
-  <KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>Кисть ландшафта может превратить землю под готовой дверью в мелкую воду, и через такой проём проходят. Кисть не ставит землю, на которой уже стоящая постройка не может стоять.</KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>
+  <KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>Исправляет возможность терраформировать поверхность в другую, не способную выдерживать уже стоящую на этой клетке постройку.</KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>
 
   <KebabTweaks.Patch.HandlerFoodDropFix>Handler Food Drop Fix</KebabTweaks.Patch.HandlerFoodDropFix>
-  <KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>Дрессировщик берёт корм и сразу бросает его на ту же клетку, потом берёт снова. Фикс оставляет лишний корм в инвентаре.</KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>
+  <KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>Исправляет ошибку с подбором корма у животноводов.</KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>
 
   <KebabTweaks.Patch.RoofDamageAndFireFix>Roof Damage And Fire Fix</KebabTweaks.Patch.RoofDamageAndFireFix>
   <KebabTweaks.Patch.RoofDamageAndFireFix.Tooltip>При выключенном Enable damage крыша всё равно теряет прочность, и выстрелы всё равно её поджигают. Фикс оставляет прочность крыши. Выключенный Enable roof fires не даёт новому пожару крыши начаться и тушит уже горящий.</KebabTweaks.Patch.RoofDamageAndFireFix.Tooltip>
   <KebabTweaks.Patch.CraftableArmorsResearchFix>Craftable Armors Research Fix</KebabTweaks.Patch.CraftableArmorsResearchFix>
   <KebabTweaks.Patch.CraftableArmorsResearchFix.Tooltip>Во вкладке технологий указаны одежда и броня, которые нельзя изготовить, пока HMC craftable all armors выключен. Фикс убирает эти строки.</KebabTweaks.Patch.CraftableArmorsResearchFix.Tooltip>
   <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix>Skyfaller Open Landing Fix</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix>
-  <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>Капсула, метеорит или обломок, которые садятся на открытое место, больше не ломают соседнюю крышу. Лампы и вещи под ней остаются. То, что садится на крышу, по-прежнему бьёт её.</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>
+  <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>Исправляет лишний урон по области, когда объекты падают в открытую клетку без крыши.</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>
   <KebabTweaks.Patch.LoggingWoodLeaveFix>Logging Wood Leave Fix</KebabTweaks.Patch.LoggingWoodLeaveFix>
-  <KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>Лесорубы рубят деревья и уходят без брёвен. Они подбирают брёвна и уносят их.</KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>
+  <KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>Исправляет рейд лесорубов, которые не забирают дерево после рубки.</KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>
   <KebabTweaks.Patch.ThickRoofRepairFix>Thick Roof Repair Fix</KebabTweaks.Patch.ThickRoofRepairFix>
-  <KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>Колонисты чинят уже целую крышу и стоят на месте. Когда крыша уже починена, они останавливаются. Крышу, которой ещё нужен ремонт, по-прежнему чинят.</KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>
+  <KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>Исправляет неправильное поведение, при котором колонисты чинят уже целую крышу.</KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>
 
   <KebabTweaks.Patch.BurnWeaponBillFix>Burn Weapon Bill Fix</KebabTweaks.Patch.BurnWeaponBillFix>
   <KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>Задания «сжечь оружие», «сжечь одежду» и «сжечь наркотики» на горне, крематории, костре или яме для сжигания могут висеть без работы, даже если вещи на складе и радиус поиска задан. Фильтр эти вещи всё равно показывает. Красное число ингредиентов рядом с объёмом работ считает складские материалы и не учитывает оружие; из‑за него задание не считается пустым. Фикс даёт колонистам, которые уже работают на этих постройках, брать задания на сжигание.</KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>
@@ -464,9 +464,9 @@
   <KebabSwitches.LetterQuote.RelicLost>Relic lost</KebabSwitches.LetterQuote.RelicLost>
   <KebabSwitches.LetterQuote.RelicsCollected>Relics collected</KebabSwitches.LetterQuote.RelicsCollected>
   <KebabSwitches.LetterQuote.RewardsForNewTitle>Title rewards</KebabSwitches.LetterQuote.RewardsForNewTitle>
-  <KebabSwitches.LetterQuote.RoleActive>role activated</KebabSwitches.LetterQuote.RoleActive>
+  <KebabSwitches.LetterQuote.RoleActive>Роль доступна</KebabSwitches.LetterQuote.RoleActive>
   <KebabSwitches.LetterQuote.RoleActiveDesc>The number of s in your colony has reached . You can now ...</KebabSwitches.LetterQuote.RoleActiveDesc>
-  <KebabSwitches.LetterQuote.RoleInactive>role deactivated</KebabSwitches.LetterQuote.RoleInactive>
+  <KebabSwitches.LetterQuote.RoleInactive>Роль недоступна</KebabSwitches.LetterQuote.RoleInactive>
   <KebabSwitches.LetterQuote.RoleInactiveDesc>Number of s in your colony fell to . role is no longer ac...</KebabSwitches.LetterQuote.RoleInactiveDesc>
   <KebabSwitches.LetterQuote.RoleLost>'s role lost</KebabSwitches.LetterQuote.RoleLost>
   <KebabSwitches.LetterQuote.SanguophageWaitingToReimplant>Xenogerm implantation</KebabSwitches.LetterQuote.SanguophageWaitingToReimplant>

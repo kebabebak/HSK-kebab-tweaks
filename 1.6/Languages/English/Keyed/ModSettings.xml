@@ -210,9 +210,9 @@ If this patch is on, the colonist can leave on their own when all of these are t
   <KebabTweaks.Patch.SoldPawnExitGoodwillFix.Tooltip>A treated prisoner sold to a trader still improves relations with the trader's faction when that caravan leaves the map. The tribute collector still pays honor for the prisoner. This fix stops that extra relations gain. Releasing a prisoner still improves relations with the prisoner's faction.</KebabTweaks.Patch.SoldPawnExitGoodwillFix.Tooltip>
 
   <KebabTweaks.Patch.FactionBombardmentOneSideFix>Faction Bombardment One Side</KebabTweaks.Patch.FactionBombardmentOneSideFix>
-  <KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>A faction shelling site or a faction fight site can start with only one side. That side then clears the field and leaves. With this on, an empty side is filled from another group that can still spawn, and a site that still has only one side is removed. A camp held by one faction is unchanged.</KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>
+  <KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>Fixes the Factional War bug where the Faction Bombardment event could not correctly assemble groups for the battle.</KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>
   <KebabTweaks.Patch.TurretUndraftLastShotFix>Turret Undraft Last Shot Fix</KebabTweaks.Patch.TurretUndraftLastShotFix>
-  <KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>A manned gun that is already aiming does not release that shot when the colonist stops manning it or when Hold fire is on. While someone is still manning the gun, the shot still happens. A gun with nobody manning it is unchanged.</KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>
+  <KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>Fixes the bug where colonists could fire an extra shell when cancelling an order to man a static weapon, including ignoring the Hold fire order.</KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>
 
   <KebabTweaks.Patch.HugsLibLogPathFix>Log Copy Fix</KebabTweaks.Patch.HugsLibLogPathFix>
   <KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>Copying the game log says the log file is missing, and the clipboard stays empty. The fix copies the log from this session.</KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>
@@ -221,21 +221,21 @@ If this patch is on, the colonist can leave on their own when all of these are t
   <KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>Recipe pages glue the amount to the product name, such as steelx1. This leaves a space before the amount.</KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>
 
   <KebabTweaks.Patch.TerrainUnderBuildingsFix>Terrain Under Buildings Fix</KebabTweaks.Patch.TerrainUnderBuildingsFix>
-  <KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>A terrain brush can turn the ground under a finished door into shallow water, and people walk through the doorway. The brush will not place ground that a building already there cannot stand on.</KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>
+  <KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>Fixes being able to terraform a surface into one that cannot support a building already standing on that cell.</KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>
 
   <KebabTweaks.Patch.HandlerFoodDropFix>Handler Food Drop Fix</KebabTweaks.Patch.HandlerFoodDropFix>
-  <KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>A handler picks up animal food and drops it on the same tile, then picks it up again. The extra food stays in inventory.</KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>
+  <KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>Fixes the feed pickup bug for animal handlers.</KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>
 
   <KebabTweaks.Patch.RoofDamageAndFireFix>Roof Damage And Fire Fix</KebabTweaks.Patch.RoofDamageAndFireFix>
   <KebabTweaks.Patch.RoofDamageAndFireFix.Tooltip>Enable damage off still wears a roof down, and shots still set that roof on fire. The roof keeps its hit points. Enable roof fires off stops new roof fires and puts out one that is already burning.</KebabTweaks.Patch.RoofDamageAndFireFix.Tooltip>
   <KebabTweaks.Patch.CraftableArmorsResearchFix>Craftable Armors Research Fix</KebabTweaks.Patch.CraftableArmorsResearchFix>
   <KebabTweaks.Patch.CraftableArmorsResearchFix.Tooltip>The research tab lists clothes and armor you cannot make while HMC craftable all armors is off. This removes those lines.</KebabTweaks.Patch.CraftableArmorsResearchFix.Tooltip>
   <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix>Skyfaller Open Landing Fix</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix>
-  <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>A drop pod, meteorite, or ship chunk that lands in the open no longer breaks the roof next to it. Lamps and items under that roof stay. Something that lands on a roof still hits that roof.</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>
+  <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>Fixes extra area damage when objects fall into an open cell with no roof.</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>
   <KebabTweaks.Patch.LoggingWoodLeaveFix>Logging Wood Leave Fix</KebabTweaks.Patch.LoggingWoodLeaveFix>
-  <KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>Lumberjacks chop trees and walk off without the logs. They pick the logs up and carry them away.</KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>
+  <KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>Fixes the lumberjack raid where they do not take the wood after chopping.</KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>
   <KebabTweaks.Patch.ThickRoofRepairFix>Thick Roof Repair Fix</KebabTweaks.Patch.ThickRoofRepairFix>
-  <KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>Colonists keep repairing a roof that is already whole, and stand there. They stop once that roof is fully repaired. A roof that still needs repair is still repaired.</KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>
+  <KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>Fixes the wrong behavior where colonists repair a roof that is already whole.</KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>
 
   <KebabTweaks.Patch.BurnWeaponBillFix>Burn Weapon Bill Fix</KebabTweaks.Patch.BurnWeaponBillFix>
   <KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>Burn weapon, burn apparel, and burn drugs bills on a kiln, crematorium, campfire, or burn pit can sit unused even when the items are in storage and the search radius is set. The filter still lists those items. A red ingredient number next to work amount counts warehouse materials and ignores weapons; it does not mean the job cannot start. The fix lets the colonists who already work those buildings take the burn jobs.</KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>
