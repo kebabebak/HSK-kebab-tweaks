@@ -76,10 +76,10 @@
   <KebabTweaks.Patch.DrillLimit.Tooltip>Lets you set an item in “{0}” separately from “{1}” on deep drills.</KebabTweaks.Patch.DrillLimit.Tooltip>
 
   <KebabTweaks.Patch.IdleWorkSearchCooldown>Idle Work Search Cooldown Patch</KebabTweaks.Patch.IdleWorkSearchCooldown>
-  <KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>Unoccupied pawns keep looking for something to do. When there is nothing for them to do, the game starts to stutter. The patch makes them wait the set number of ticks (0-100000) before they look again. While they wait, they still walk around the map. A longer wait means fewer of these searches and a smoother game.</KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>
+  <KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>Adds an extra delay before an idle colonist looks for work. This lowers the load when many colonists have nothing to do. The default delay is 6000, which is 1/10 of a game day, so a pawn goes through the heavy list of all their work at most 10 times a day.</KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>
 
   <KebabTweaks.Patch.AllowedAreaLock>Allowed Area Lock Patch</KebabTweaks.Patch.AllowedAreaLock>
-  <KebabTweaks.Patch.AllowedAreaLock.Tooltip>Stops colonists from pathing outside their assigned area. Drafting a colonist and a mental break still let them leave.</KebabTweaks.Patch.AllowedAreaLock.Tooltip>
+  <KebabTweaks.Patch.AllowedAreaLock.Tooltip>Stops colonists from pathing outside their assigned area. Drafting a colonist, a mental break, and other exceptions still let them leave.</KebabTweaks.Patch.AllowedAreaLock.Tooltip>
   <AllowedAreaLock.FleeAttack>Ignore colonist reactions to threats</AllowedAreaLock.FleeAttack>
   <AllowedAreaLock.FleeAttackTooltip>Any threat reaction assigned to colonists will not let them leave the assigned area.</AllowedAreaLock.FleeAttackTooltip>
   <AllowedAreaLock.Achtung>Honor Achtung orders</AllowedAreaLock.Achtung>
@@ -112,8 +112,6 @@
 
   <KebabTweaks.Patch.CompressibleOverlapFix>Overlapping Save Objects Fix</KebabTweaks.Patch.CompressibleOverlapFix>
   <KebabTweaks.Patch.CompressibleOverlapFix.Tooltip>When several fossils, rock chunks, or similar objects occupy the same cell, every save prints an error. New maps will not stack those objects. On an existing save they are moved to a free nearby cell, or removed if no cell is free.</KebabTweaks.Patch.CompressibleOverlapFix.Tooltip>
-  <KebabTweaks.Patch.CompressibleOverlapFix.EnableLogging>Enable logging</KebabTweaks.Patch.CompressibleOverlapFix.EnableLogging>
-  <KebabTweaks.Patch.CompressibleOverlapFix.EnableLoggingTooltip>Write how many overlapping objects were moved or removed to Player.log (prefix [CompressibleOverlapFix]).</KebabTweaks.Patch.CompressibleOverlapFix.EnableLoggingTooltip>
 
   <KebabTweaks.Patch.ApparelPolicyLoad>Apparel Policy Load Patch</KebabTweaks.Patch.ApparelPolicyLoad>
   <KebabTweaks.Patch.ApparelPolicyLoad.Tooltip>When loading a saved apparel policy via Save Storage Settings, create a new policy named after the save file instead of overwriting the selected one.</KebabTweaks.Patch.ApparelPolicyLoad.Tooltip>
@@ -181,7 +179,7 @@ If this patch is on, the colonist can leave on their own when all of these are t
 1. The gun finds no target by the end of the delay.
 2. The colonist is not drafted.
 3. Hold fire is not active on the gun.</KebabTweaks.Patch.CombatExtended.Tooltip>
-  <KebabTweaks.CombatExtended.LeaveGun>Delay before leaving</KebabTweaks.CombatExtended.LeaveGun>
+  <KebabTweaks.CombatExtended.LeaveGun>Delay before leaving (in ticks)</KebabTweaks.CombatExtended.LeaveGun>
   <KebabTweaks.CombatExtended.IgnoreHoldFire>Ignore "Hold fire"</KebabTweaks.CombatExtended.IgnoreHoldFire>
   <KebabTweaks.CombatExtended.IgnoreHoldFire.Tooltip>Disables condition "3. Hold fire is not active on the gun".</KebabTweaks.CombatExtended.IgnoreHoldFire.Tooltip>
 
@@ -215,7 +213,7 @@ If this patch is on, the colonist can leave on their own when all of these are t
   <KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>Fixes the bug where colonists could fire an extra shell when cancelling an order to man a static weapon, including ignoring the Hold fire order.</KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>
 
   <KebabTweaks.Patch.HugsLibLogPathFix>Log Copy Fix</KebabTweaks.Patch.HugsLibLogPathFix>
-  <KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>Copying the game log says the log file is missing, and the clipboard stays empty. The fix copies the log from this session.</KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>
+  <KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>Fixes the bug where the log is written incorrectly and is not copied to the clipboard.</KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>
 
   <KebabTweaks.Patch.WikiRimRecipeCountFix>WikiRim Recipe Count Fix</KebabTweaks.Patch.WikiRimRecipeCountFix>
   <KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>Recipe pages glue the amount to the product name, such as steelx1. This leaves a space before the amount.</KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>
@@ -236,6 +234,18 @@ If this patch is on, the colonist can leave on their own when all of these are t
   <KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>Fixes the lumberjack raid where they do not take the wood after chopping.</KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>
   <KebabTweaks.Patch.ThickRoofRepairFix>Thick Roof Repair Fix</KebabTweaks.Patch.ThickRoofRepairFix>
   <KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>Fixes the wrong behavior where colonists repair a roof that is already whole.</KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>
+  <KebabTweaks.Patch.PrisonerCaravanWeaponFix>Prisoner Caravan Weapon Fix</KebabTweaks.Patch.PrisonerCaravanWeaponFix>
+  <KebabTweaks.Patch.PrisonerCaravanWeaponFix.Tooltip>Fixes the bug where prisoners pick up a weapon when they are added to a caravan.</KebabTweaks.Patch.PrisonerCaravanWeaponFix.Tooltip>
+  <KebabTweaks.Patch.FishingBaitPickupFix>Fishing Bait Pickup Fix</KebabTweaks.Patch.FishingBaitPickupFix>
+  <KebabTweaks.Patch.FishingBaitPickupFix.Tooltip>Fixes the bug where a colonist stands by fishing bait, picking it up and dropping it.</KebabTweaks.Patch.FishingBaitPickupFix.Tooltip>
+  <KebabTweaks.Patch.LocksPetDoorFix>Pets Door Fix</KebabTweaks.Patch.LocksPetDoorFix>
+  <KebabTweaks.Patch.LocksPetDoorFix.Tooltip>Fixes the behavior where a large colony animal walks through a door set to Pets door, which allows an animal no larger than medium size (0.86).</KebabTweaks.Patch.LocksPetDoorFix.Tooltip>
+  <KebabTweaks.Patch.FormingCaravanDoorFix>Forming Caravan Door Fix</KebabTweaks.Patch.FormingCaravanDoorFix>
+  <KebabTweaks.Patch.FormingCaravanDoorFix.Tooltip>Fixes the bug where an animal walks through a door while a caravan is forming, even if animals are turned off.</KebabTweaks.Patch.FormingCaravanDoorFix.Tooltip>
+  <KebabTweaks.Patch.CellDoorFix>Cell Door Fix</KebabTweaks.Patch.CellDoorFix>
+  <KebabTweaks.Patch.CellDoorFix.Tooltip>Fixes the behavior where an animal that cannot pass a fence opens a cell door by itself.</KebabTweaks.Patch.CellDoorFix.Tooltip>
+  <KebabTweaks.Patch.DevToolbarIconFix>Dev Toolbar Icon Fix</KebabTweaks.Patch.DevToolbarIconFix>
+  <KebabTweaks.Patch.DevToolbarIconFix.Tooltip>Fixes the width of the top dev mode toolbar.</KebabTweaks.Patch.DevToolbarIconFix.Tooltip>
 
   <KebabTweaks.Patch.BurnWeaponBillFix>Burn Weapon Bill Fix</KebabTweaks.Patch.BurnWeaponBillFix>
   <KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>Burn weapon, burn apparel, and burn drugs bills on a kiln, crematorium, campfire, or burn pit can sit unused even when the items are in storage and the search radius is set. The filter still lists those items. A red ingredient number next to work amount counts warehouse materials and ignores weapons; it does not mean the job cannot start. The fix lets the colonists who already work those buildings take the burn jobs.</KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>
@@ -248,10 +258,8 @@ If this patch is on, the colonist can leave on their own when all of these are t
 
   <KebabTweaks.Patch.UfFillExtraIngredientsFix>Fermenter Fill Amounts Fix</KebabTweaks.Patch.UfFillExtraIngredientsFix>
   <KebabTweaks.Patch.UfFillExtraIngredientsFix.Tooltip>Lets haulers (including cargo drones) finish fermenter fills when they can carry more than the bill needs. With Carry only the bill amount on, extra stays in the stockpile it was taken from. With it off, extra is left on the ground by the fermenter. Without the fix the hauler walks up, does nothing, and tries again.</KebabTweaks.Patch.UfFillExtraIngredientsFix.Tooltip>
-  <KebabTweaks.Patch.UfFillExtraIngredientsFix.EnableLogging>Enable logging</KebabTweaks.Patch.UfFillExtraIngredientsFix.EnableLogging>
-  <KebabTweaks.Patch.UfFillExtraIngredientsFix.EnableLoggingTooltip>Write fermenter fill pickup clamps, leftover queue prunes, and placed-count trims to Player.log (prefix [UfFillExtraIngredientsFix]).</KebabTweaks.Patch.UfFillExtraIngredientsFix.EnableLoggingTooltip>
   <KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickup>Carry only the bill amount</KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickup>
-  <KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickupTooltip>The hauler picks up only as much as the fermenter bill needs. Extra stays in the stockpile it was taken from. Turn this off to keep taking full stacks; leftovers then stay on the ground by the fermenter after fill.</KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickupTooltip>
+  <KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickupTooltip>The hauler picks up only the amount the fermenter needs. Turn this off to take the whole stack.</KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickupTooltip>
 
   <KebabSwitches.EnableLogging>Enable logging</KebabSwitches.EnableLogging>
   <KebabSwitches.IgnoreAll>Ignore all</KebabSwitches.IgnoreAll>
@@ -527,22 +535,14 @@ If this patch is on, the colonist can leave on their own when all of these are t
   <KebabSwitches.LetterQuote.FleshbeastsEmerging>Fleshbeasts emerging</KebabSwitches.LetterQuote.FleshbeastsEmerging>
 
 
-  <CatCrazyTimePatch.EnableLogging>Enable logging</CatCrazyTimePatch.EnableLogging>
-  <CatCrazyTimePatch.EnableLoggingTooltip>Log CrazyTime toil-count resume and curToilIndex clamps to Player.log (prefix [CatCrazyTimePatch]).</CatCrazyTimePatch.EnableLoggingTooltip>
-
-  <CatFloorSleepPatch.EnableLogging>Enable logging</CatFloorSleepPatch.EnableLogging>
-  <CatFloorSleepPatch.EnableLoggingTooltip>Log floor sleep-cell reassignments and recoveries to Player.log (prefix [CatFloorSleepPatch]).</CatFloorSleepPatch.EnableLoggingTooltip>
-
   <GrowerCutTreesPatch.EnableLogging>Enable logging</GrowerCutTreesPatch.EnableLogging>
 
   <LowTpsPawnDump.EnableLogging>Enable logging</LowTpsPawnDump.EnableLogging>
-  <LowTpsPawnDump.EnableLoggingTooltip>When enabled, writes pawn state blocks to Player.log when on-screen TPS falls below the threshold.</LowTpsPawnDump.EnableLoggingTooltip>
+  <LowTpsPawnDump.EnableLoggingTooltip>When TPS falls below the threshold, writes pawns and their jobs to the log.</LowTpsPawnDump.EnableLoggingTooltip>
   <LowTpsPawnDump.ColonistsOnly>Colonists only</LowTpsPawnDump.ColonistsOnly>
   <LowTpsPawnDump.ColonistsOnlyTooltip>Dump only player colonists (pawn.IsColonist). Skips animals, guests, and wildlife.</LowTpsPawnDump.ColonistsOnlyTooltip>
   <LowTpsPawnDump.SkipWhenPaused>Skip when paused</LowTpsPawnDump.SkipWhenPaused>
   <LowTpsPawnDump.SkipWhenPausedTooltip>Do not dump while the game is paused or expected TPS is 0.</LowTpsPawnDump.SkipWhenPausedTooltip>
-  <LowTpsPawnDump.LogStartupMessage>Log mod startup message</LowTpsPawnDump.LogStartupMessage>
-  <LowTpsPawnDump.LogStartupMessageTooltip>Write a short [LowTpsPawnDump] Loaded line to Player.log when the feature initializes.</LowTpsPawnDump.LogStartupMessageTooltip>
   <LowTpsPawnDump.TpsThreshold>TPS threshold (same counter as on-screen N)</LowTpsPawnDump.TpsThreshold>
   <LowTpsPawnDump.LogCooldownSeconds>Log cooldown (seconds)</LowTpsPawnDump.LogCooldownSeconds>
 
@@ -562,12 +562,5 @@ If this patch is on, the colonist can leave on their own when all of these are t
   <KebabTweaks.DrillLimit.CannotDrill>Cannot drill using {0}. Limit reached: {1} {2}</KebabTweaks.DrillLimit.CannotDrill>
   <KebabTweaks.DrillLimit.DrillResource>Drill resource: {0}</KebabTweaks.DrillLimit.DrillResource>
 
-  <TakeFromMendingPatch.EnableLogging>Enable logging</TakeFromMendingPatch.EnableLogging>
-  <TakeFromMendingPatch.EnableLoggingTooltip>Log detailed ingredient-search decisions to Player.log (prefix [TakeFromMendingPatch]).</TakeFromMendingPatch.EnableLoggingTooltip>
-  <TakeFromMendingPatch.ShowMaintenanceMessages>Log maintenance messages</TakeFromMendingPatch.ShowMaintenanceMessages>
-  <TakeFromMendingPatch.ShowMaintenanceMessagesTooltip>Log routine maintenance actions such as pruning stale bill-data keys from ExtraBillData.</TakeFromMendingPatch.ShowMaintenanceMessagesTooltip>
-
-  <TradeCaravanLordFixPatch.EnableLogging>Enable logging</TradeCaravanLordFixPatch.EnableLogging>
-  <TradeCaravanLordFixPatch.EnableLoggingTooltip>Write detailed diagnostics to Player.log (prefix [TradeCaravanLordFixPatch]).</TradeCaravanLordFixPatch.EnableLoggingTooltip>
 
 </LanguageData>

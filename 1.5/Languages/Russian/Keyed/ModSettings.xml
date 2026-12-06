@@ -73,10 +73,10 @@
   <KebabTweaks.Patch.LowTpsPawnDump.Tooltip>Пишет в лог задачи пешек, когда экранный TPS HSK падает ниже порога.</KebabTweaks.Patch.LowTpsPawnDump.Tooltip>
 
   <KebabTweaks.Patch.IdleWorkSearchCooldown>Idle Work Search Cooldown Patch</KebabTweaks.Patch.IdleWorkSearchCooldown>
-  <KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>Незанятые пешки снова и снова ищут, чем заняться. Если им нечего делать, игра из-за этого начинает тормозить. Патч заставляет их подождать заданное число тиков (0-100000) и только потом искать снова. Пока они ждут, они ходят по карте. Чем больше число, тем реже такие поиски и тем ровнее идёт игра.</KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>
+  <KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>Назначает дополнительную задержку на поиск работы незанятому колонисту. Функция призвана уменьшить нагрузку при большом количестве незанятых колонистов. По умолчанию значение задержки 6000, что равняется 1/10 игрового дня - так пешка будет проходить по тяжелому списку всех своих работ не больше 10 раз в день.</KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>
 
   <KebabTweaks.Patch.AllowedAreaLock>Allowed Area Lock Patch</KebabTweaks.Patch.AllowedAreaLock>
-  <KebabTweaks.Patch.AllowedAreaLock.Tooltip>Запрещает колонистам прокладывать путь за пределами назначенной зоны. Призыв колониста и нервный срыв по-прежнему позволяют выйти.</KebabTweaks.Patch.AllowedAreaLock.Tooltip>
+  <KebabTweaks.Patch.AllowedAreaLock.Tooltip>Запрещает колонистам прокладывать путь за пределами назначенной зоны. Призыв колониста, нервный срыв и другие исключения по-прежнему позволяют выйти.</KebabTweaks.Patch.AllowedAreaLock.Tooltip>
   <AllowedAreaLock.FleeAttack>Игнорировать реакции колонистов на угрозу</AllowedAreaLock.FleeAttack>
   <AllowedAreaLock.FleeAttackTooltip>Любая реакция на угрозу, назначенная колонистам, не позволит выйти из назначенной зоны.</AllowedAreaLock.FleeAttackTooltip>
   <AllowedAreaLock.Achtung>Учитывать приказы Achtung</AllowedAreaLock.Achtung>
@@ -112,8 +112,6 @@
 
   <KebabTweaks.Patch.CompressibleOverlapFix>Overlapping Save Objects Fix</KebabTweaks.Patch.CompressibleOverlapFix>
   <KebabTweaks.Patch.CompressibleOverlapFix.Tooltip>Если несколько окаменелостей, камней или похожих объектов занимают одну клетку, при каждом сохранении в лог пишется ошибка. На новых картах такие объекты больше не ставятся друг на друга. В уже созданном поселении лишние переносятся на свободную клетку рядом или удаляются, если места нет.</KebabTweaks.Patch.CompressibleOverlapFix.Tooltip>
-  <KebabTweaks.Patch.CompressibleOverlapFix.EnableLogging>Включить логирование</KebabTweaks.Patch.CompressibleOverlapFix.EnableLogging>
-  <KebabTweaks.Patch.CompressibleOverlapFix.EnableLoggingTooltip>Записывать в Player.log, сколько пересекающихся объектов перенесено или удалено (префикс [CompressibleOverlapFix]).</KebabTweaks.Patch.CompressibleOverlapFix.EnableLoggingTooltip>
 
   <KebabTweaks.Patch.ApparelPolicyLoad>Apparel Policy Load Patch</KebabTweaks.Patch.ApparelPolicyLoad>
   <KebabTweaks.Patch.ApparelPolicyLoad.Tooltip>При загрузке сохранённой политики одежды через Save Storage Settings создаёт новую политику с именем файла вместо перезаписи выбранной.</KebabTweaks.Patch.ApparelPolicyLoad.Tooltip>
@@ -169,7 +167,7 @@
 1. Орудие не находит цель по истечении задержки.
 2. Колонист не в режиме призыва игроком.
 3. На орудии не активен приказ «Остановить огонь».</KebabTweaks.Patch.CombatExtended.Tooltip>
-  <KebabTweaks.CombatExtended.LeaveGun>Задержка перед уходом</KebabTweaks.CombatExtended.LeaveGun>
+  <KebabTweaks.CombatExtended.LeaveGun>Задержка перед уходом (в тиках)</KebabTweaks.CombatExtended.LeaveGun>
   <KebabTweaks.CombatExtended.IgnoreHoldFire>Игнорировать «Остановить огонь»</KebabTweaks.CombatExtended.IgnoreHoldFire>
   <KebabTweaks.CombatExtended.IgnoreHoldFire.Tooltip>Отключает условие "3. На орудии не активен приказ «Остановить огонь»"</KebabTweaks.CombatExtended.IgnoreHoldFire.Tooltip>
 
@@ -200,10 +198,10 @@
   <KebabTweaks.Patch.FactionBombardmentOneSideFix>Faction Bombardment One Side</KebabTweaks.Patch.FactionBombardmentOneSideFix>
   <KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>Исправляет ошибку Factional War, когда событие «Фракционная бомбардировка» не могла правильно собрать группы для сражения.</KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>
   <KebabTweaks.Patch.TurretUndraftLastShotFix>Turret Undraft Last Shot Fix</KebabTweaks.Patch.TurretUndraftLastShotFix>
-  <KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>Исправляет ошибку, при которой колонисты могли отправлять дополнительный снаряд при отмене приказа на управление статичным орудием, в том числе игнорируя приказ «Остановить огонь».</KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>
+  <KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>Исправляет поведение, при котором колонисты могли отправлять дополнительный снаряд при отмене приказа на управление статичным орудием, в том числе игнорируя приказ «Остановить огонь».</KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>
 
   <KebabTweaks.Patch.HugsLibLogPathFix>Log Copy Fix</KebabTweaks.Patch.HugsLibLogPathFix>
-  <KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>Копирование лога игры сообщает, что файл лога не найден, и в буфер ничего не попадает. Фикс копирует лог этой сессии.</KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>
+  <KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>Исправляет ошибку, при которой лог формируется неправильно и не копируется в буфер обмена.</KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>
 
   <KebabTweaks.Patch.WikiRimRecipeCountFix>WikiRim Recipe Count Fix</KebabTweaks.Patch.WikiRimRecipeCountFix>
   <KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>На страницах рецептов количество прилипает к названию продукта, например стальx1. Фикс ставит пробел перед количеством.</KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>
@@ -223,14 +221,24 @@
   <KebabTweaks.Patch.LoggingWoodLeaveFix>Logging Wood Leave Fix</KebabTweaks.Patch.LoggingWoodLeaveFix>
   <KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>Исправляет рейд лесорубов, которые не забирают дерево после рубки.</KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>
   <KebabTweaks.Patch.ThickRoofRepairFix>Thick Roof Repair Fix</KebabTweaks.Patch.ThickRoofRepairFix>
-  <KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>Исправляет неправильное поведение, при котором колонисты чинят уже целую крышу.</KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>
+  <KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>Исправляет поведение, при котором колонисты чинят уже целую крышу.</KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>
+  <KebabTweaks.Patch.PrisonerCaravanWeaponFix>Prisoner Caravan Weapon Fix</KebabTweaks.Patch.PrisonerCaravanWeaponFix>
+  <KebabTweaks.Patch.PrisonerCaravanWeaponFix.Tooltip>Исправляет поведение, при котором пленные берут оружие, когда их добавляют в караван.</KebabTweaks.Patch.PrisonerCaravanWeaponFix.Tooltip>
+  <KebabTweaks.Patch.FishingBaitPickupFix>Fishing Bait Pickup Fix</KebabTweaks.Patch.FishingBaitPickupFix>
+  <KebabTweaks.Patch.FishingBaitPickupFix.Tooltip>Исправляет поведение, при котором колонист стоит у наживки, берёт её и кладёт обратно.</KebabTweaks.Patch.FishingBaitPickupFix.Tooltip>
+  <KebabTweaks.Patch.LocksPetDoorFix>Pets Door Fix</KebabTweaks.Patch.LocksPetDoorFix>
+  <KebabTweaks.Patch.LocksPetDoorFix.Tooltip>Исправляет поведение, при котором крупное животное поселения проходит через дверь, когда на двери установлен режим «Дверь для питомцев», что разрешает животное не больше среднего размера (0.86).</KebabTweaks.Patch.LocksPetDoorFix.Tooltip>
+  <KebabTweaks.Patch.FormingCaravanDoorFix>Forming Caravan Door Fix</KebabTweaks.Patch.FormingCaravanDoorFix>
+  <KebabTweaks.Patch.FormingCaravanDoorFix.Tooltip>Исправляет поведение, при котором животное проходит через дверь во время сбора каравана, даже если дверь закрыта для животных режимом Locks.</KebabTweaks.Patch.FormingCaravanDoorFix.Tooltip>
+  <KebabTweaks.Patch.CellDoorFix>Cell Door Fix</KebabTweaks.Patch.CellDoorFix>
+  <KebabTweaks.Patch.CellDoorFix.Tooltip>Исправляет поведение, при котором животное, которое не проходит через ограду, само открывает дверь камеры.</KebabTweaks.Patch.CellDoorFix.Tooltip>
+  <KebabTweaks.Patch.DevToolbarIconFix>Dev Toolbar Icon Fix</KebabTweaks.Patch.DevToolbarIconFix>
+  <KebabTweaks.Patch.DevToolbarIconFix.Tooltip>Исправляет ширину верхней панели режима разработчика.</KebabTweaks.Patch.DevToolbarIconFix.Tooltip>
 
   <KebabTweaks.Patch.UfFillExtraIngredientsFix>Fermenter Fill Amounts Fix</KebabTweaks.Patch.UfFillExtraIngredientsFix>
   <KebabTweaks.Patch.UfFillExtraIngredientsFix.Tooltip>Позволяет грузчикам (в том числе грузовому дрону) завершать загрузку ферментера, даже если они могут нести больше, чем нужно заданию. Если включено «Переносить только норму задания», лишнее остаётся в складе, откуда его взяли. Если выключено - лишнее остаётся на земле у ферментера. Без фикса грузчик подходит, ничего не делает и пробует снова.</KebabTweaks.Patch.UfFillExtraIngredientsFix.Tooltip>
-  <KebabTweaks.Patch.UfFillExtraIngredientsFix.EnableLogging>Включить логирование</KebabTweaks.Patch.UfFillExtraIngredientsFix.EnableLogging>
-  <KebabTweaks.Patch.UfFillExtraIngredientsFix.EnableLoggingTooltip>Записывать в Player.log ограничения забора при загрузке ферментера, очистку очереди остатков и обрезку положенного количества (префикс [UfFillExtraIngredientsFix]).</KebabTweaks.Patch.UfFillExtraIngredientsFix.EnableLoggingTooltip>
   <KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickup>Переносить только норму задания</KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickup>
-  <KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickupTooltip>Грузчик берёт только столько, сколько нужно заданию ферментера. Лишнее остаётся в складе, откуда его взяли. Выключите, чтобы по-прежнему брать полные стаки: после загрузки остаток ляжет на землю у ферментера.</KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickupTooltip>
+  <KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickupTooltip>Грузчик берёт только нужное количество для заполнения ферментера. Если выключить, берёт весь стак.</KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickupTooltip>
 
   <KebabSwitches.EnableLogging>Включить логирование</KebabSwitches.EnableLogging>
   <KebabSwitches.IgnoreAll>Игнорировать все</KebabSwitches.IgnoreAll>
@@ -499,22 +507,14 @@
   <KebabSwitches.LetterQuote.StorytellerFrenzy>{0} в ярости</KebabSwitches.LetterQuote.StorytellerFrenzy>
 
 
-  <CatCrazyTimePatch.EnableLogging>Включить логирование</CatCrazyTimePatch.EnableLogging>
-  <CatCrazyTimePatch.EnableLoggingTooltip>Записывать в Player.log возобновление CrazyTime и сжатие curToilIndex (префикс [CatCrazyTimePatch]).</CatCrazyTimePatch.EnableLoggingTooltip>
-
-  <CatFloorSleepPatch.EnableLogging>Включить логирование</CatFloorSleepPatch.EnableLogging>
-  <CatFloorSleepPatch.EnableLoggingTooltip>Записывать в Player.log переназначение клеток сна и восстановление после ошибок (префикс [CatFloorSleepPatch]).</CatFloorSleepPatch.EnableLoggingTooltip>
-
   <GrowerCutTreesPatch.EnableLogging>Включить логирование</GrowerCutTreesPatch.EnableLogging>
 
   <LowTpsPawnDump.EnableLogging>Включить логирование</LowTpsPawnDump.EnableLogging>
-  <LowTpsPawnDump.EnableLoggingTooltip>При включении при падении TPS с экрана ниже порога пишет в Player.log блок с пешками и их задачами.</LowTpsPawnDump.EnableLoggingTooltip>
+  <LowTpsPawnDump.EnableLoggingTooltip>При падении TPS ниже порога записывает в лог пешек с их задачами.</LowTpsPawnDump.EnableLoggingTooltip>
   <LowTpsPawnDump.ColonistsOnly>Только колонисты</LowTpsPawnDump.ColonistsOnly>
   <LowTpsPawnDump.ColonistsOnlyTooltip>Дампить только колонистов игрока (pawn.IsColonist). Без животных, гостей и диких пешек.</LowTpsPawnDump.ColonistsOnlyTooltip>
   <LowTpsPawnDump.SkipWhenPaused>Пропускать на паузе</LowTpsPawnDump.SkipWhenPaused>
   <LowTpsPawnDump.SkipWhenPausedTooltip>Не записывать дамп на паузе или когда ожидаемый TPS равен 0.</LowTpsPawnDump.SkipWhenPausedTooltip>
-  <LowTpsPawnDump.LogStartupMessage>Сообщение о загрузке мода</LowTpsPawnDump.LogStartupMessage>
-  <LowTpsPawnDump.LogStartupMessageTooltip>Записывать строку [LowTpsPawnDump] Loaded в Player.log при инициализации фичи.</LowTpsPawnDump.LogStartupMessageTooltip>
   <LowTpsPawnDump.TpsThreshold>Порог TPS (тот же счётчик, что N на экране)</LowTpsPawnDump.TpsThreshold>
   <LowTpsPawnDump.LogCooldownSeconds>Пауза между логами (сек)</LowTpsPawnDump.LogCooldownSeconds>
 
@@ -534,13 +534,6 @@
   <KebabTweaks.DrillLimit.CannotDrill>Невозможно бурить, используя {0}. Лимит был достигнут: {1} {2}</KebabTweaks.DrillLimit.CannotDrill>
   <KebabTweaks.DrillLimit.DrillResource>Ресурс буровой установки: {0}</KebabTweaks.DrillLimit.DrillResource>
 
-  <TakeFromMendingPatch.EnableLogging>Включить логирование</TakeFromMendingPatch.EnableLogging>
-  <TakeFromMendingPatch.EnableLoggingTooltip>Записывать в Player.log подробности поиска ингредиентов (префикс [TakeFromMendingPatch]).</TakeFromMendingPatch.EnableLoggingTooltip>
-  <TakeFromMendingPatch.ShowMaintenanceMessages>Логировать служебные сообщения</TakeFromMendingPatch.ShowMaintenanceMessages>
-  <TakeFromMendingPatch.ShowMaintenanceMessagesTooltip>Записывать в Player.log служебные действия, например очистку устаревших ключей заданий в ExtraBillData.</TakeFromMendingPatch.ShowMaintenanceMessagesTooltip>
-
-  <TradeCaravanLordFixPatch.EnableLogging>Включить логирование</TradeCaravanLordFixPatch.EnableLogging>
-  <TradeCaravanLordFixPatch.EnableLoggingTooltip>Записывать подробную диагностику в Player.log (префикс [TradeCaravanLordFixPatch]).</TradeCaravanLordFixPatch.EnableLoggingTooltip>
 
   <KebabTweaks.Patch.ArchitectInfoBoxFpsFix>Architect Info Box Frame Rate Fix</KebabTweaks.Patch.ArchitectInfoBoxFpsFix>
   <KebabTweaks.Patch.ArchitectInfoBoxFpsFix.Tooltip>Выбор постройки с длинным описанием может снизить число кадров, пока эта постройка выбрана. Укороченное описание остаётся тем же.</KebabTweaks.Patch.ArchitectInfoBoxFpsFix.Tooltip>

@@ -2,7 +2,7 @@
 <ModMetaData>
   <packageId>kebabebak.hsk.kebab.tweaks</packageId>
   <name>HSK kebab tweaks</name>
-  <modVersion>1.26</modVersion>
+  <modVersion>1.27</modVersion>
   <author>kebabebak</author>
   <supportedVersions>
     <li>1.5</li>
@@ -88,6 +88,7 @@ https://github.com/kebabebak/HSK-kebab-tweaks</description>
     <li>jamaicancastle.RF.fertilefields</li>
     <li>qwerty19106.researchtreesk</li>
     <li>SR.ModRimworld.RaidExtension</li>
+    <li>avius.locks</li>
   </loadAfter>
   <incompatibleWith>
     <li>kebabebak.HSKKebabSwitches</li>
