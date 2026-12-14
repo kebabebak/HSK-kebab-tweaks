@@ -184,6 +184,8 @@
   <KebabTweaks.WorkTabSearch.TightColumns>Уменьшить отступы между колонками</KebabTweaks.WorkTabSearch.TightColumns>
   <KebabTweaks.WorkTabSearch.ExtraPages>Дополнительные страницы вкладки «Работа»</KebabTweaks.WorkTabSearch.ExtraPages>
   <KebabTweaks.WorkTabSearch.ExtraPages.Tooltip>Добавляет кнопки перелистывания страниц во вкладку «Работа», если страниц больше 0, и указанное количество дополнительных страниц. Каждая страница содержит свои настройки вкладки «Работа», в том числе свои скрытые/отображаемые параметры, если настроить их после выбора страницы. Одновременно применяется только одна страница задач, которая выбрана в данный момент.</KebabTweaks.WorkTabSearch.ExtraPages.Tooltip>
+  <KebabTweaks.WorkTabSearch.ExtraPagesAtStart>Дополнительные страницы на старте сценария</KebabTweaks.WorkTabSearch.ExtraPagesAtStart>
+  <KebabTweaks.WorkTabSearch.ExtraPagesAtStart.Tooltip>При старте сценария ставит значение из этого поля в настройку выше.</KebabTweaks.WorkTabSearch.ExtraPagesAtStart.Tooltip>
 
   <KebabTweaks.CompatibilityPatches>Патчи совместимости</KebabTweaks.CompatibilityPatches>
   <KebabTweaks.Patch.WikiRim>[WikiRim] Search Improvement</KebabTweaks.Patch.WikiRim>

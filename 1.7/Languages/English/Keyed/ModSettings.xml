@@ -184,6 +184,8 @@
   <KebabTweaks.WorkTabSearch.TightColumns>Reduce the gaps between columns</KebabTweaks.WorkTabSearch.TightColumns>
   <KebabTweaks.WorkTabSearch.ExtraPages>Extra Work tab pages</KebabTweaks.WorkTabSearch.ExtraPages>
   <KebabTweaks.WorkTabSearch.ExtraPages.Tooltip>Adds page buttons to the Work tab when the number is above 0, and that many extra pages. Each page keeps its own Work tab settings, including what is shown or hidden, if you set that up after selecting the page. Only one page of tasks is applied at a time, the one that is selected.</KebabTweaks.WorkTabSearch.ExtraPages.Tooltip>
+  <KebabTweaks.WorkTabSearch.ExtraPagesAtStart>Extra pages at scenario start</KebabTweaks.WorkTabSearch.ExtraPagesAtStart>
+  <KebabTweaks.WorkTabSearch.ExtraPagesAtStart.Tooltip>When a scenario starts, puts the value from this field into the setting above.</KebabTweaks.WorkTabSearch.ExtraPagesAtStart.Tooltip>
 
   <KebabTweaks.CompatibilityPatches>Compatibility patches</KebabTweaks.CompatibilityPatches>
   <KebabTweaks.Patch.WikiRim>[WikiRim] Search Improvement</KebabTweaks.Patch.WikiRim>
