@@ -153,6 +153,14 @@
   <KebabTweaks.Patch.MonumentMaterialOnMap>Monument Material Patch</KebabTweaks.Patch.MonumentMaterialOnMap>
   <KebabTweaks.Patch.MonumentMaterialOnMap.Tooltip>При выборе материалов монумента пол или материал скрывается, если каждого нужного предмета на карте нет совсем. Если есть хотя бы один из нужных предметов, вариант остаётся в списке, даже когда этого не хватает на одну клетку.</KebabTweaks.Patch.MonumentMaterialOnMap.Tooltip>
 
+  <KebabTweaks.Patch.WorkTabSearch>Work Tab Search Patch</KebabTweaks.Patch.WorkTabSearch>
+  <KebabTweaks.Patch.WorkTabSearch.Tooltip>На вкладке Работа набранный текст скрывает столбцы работ, которые ему не соответствуют. Столбец работы остаётся, если совпало его название, текст при наведении или одна из подработ. Столбцы, которые не являются работой, остаются видимыми.</KebabTweaks.Patch.WorkTabSearch.Tooltip>
+  <KebabTweaks.WorkTabSearch.ClearHotkey>Добавить горячие клавиши на обнуление приоритета поселенца или работы</KebabTweaks.WorkTabSearch.ClearHotkey>
+  <KebabTweaks.WorkTabSearch.ClearHotkey.Tooltip>Добавляет комбинацию Ctrl+ПКМ, которая работает только при наведении на колониста поселения или столбец работы во вкладке «Работа», убирая все приоритеты. Также добавляет строку в подсказку к заголовкам Work Tab.</KebabTweaks.WorkTabSearch.ClearHotkey.Tooltip>
+  <KebabTweaks.WorkTabSearch.ClearHotkey.TipLine>Ctrl+ПКМ удалит приоритет с этого столбца или строки</KebabTweaks.WorkTabSearch.ClearHotkey.TipLine>
+  <KebabTweaks.WorkTabSearch.ScrollHotkey>Исправить нерабочие горячие клавиши</KebabTweaks.WorkTabSearch.ScrollHotkey>
+  <KebabTweaks.WorkTabSearch.ScrollHotkey.Tooltip>Возвращает работоспособность комбинаций Shift+прокрутка при наведении на колониста поселения или заголовок работы. Также отменяет необходимость зажимать Shift при прокрутке таблицы вбок во вкладке «Работа».</KebabTweaks.WorkTabSearch.ScrollHotkey.Tooltip>
+
   <KebabTweaks.CompatibilityPatches>Патчи совместимости</KebabTweaks.CompatibilityPatches>
   <KebabTweaks.Patch.WikiRim>ComP: [O21] WikiRim (Continued)</KebabTweaks.Patch.WikiRim>
   <KebabTweaks.Patch.WikiRim.PackageSuffix>Mlie.WikiRim</KebabTweaks.Patch.WikiRim.PackageSuffix>
@@ -407,100 +415,100 @@
   <KebabSwitches.LetterQuote.QuestConcludedLabel>Задание завершено</KebabSwitches.LetterQuote.QuestConcludedLabel>
   <KebabSwitches.LetterQuote.QuestFailedLabel>Задание провалено</KebabSwitches.LetterQuote.QuestFailedLabel>
   <KebabSwitches.LetterQuote.TechprintAppliedLabel>Применён чертёж</KebabSwitches.LetterQuote.TechprintAppliedLabel>
-  <KebabSwitches.LetterQuote.ColonistPregnancyLaborLabel>in labor!</KebabSwitches.LetterQuote.ColonistPregnancyLaborLabel>
-  <KebabSwitches.LetterQuote.Adopted>adopted</KebabSwitches.LetterQuote.Adopted>
-  <KebabSwitches.LetterQuote.ArchonexusStructureResearched>studied</KebabSwitches.LetterQuote.ArchonexusStructureResearched>
-  <KebabSwitches.LetterQuote.ArchonexusWealthReached>Quest '' available</KebabSwitches.LetterQuote.ArchonexusWealthReached>
-  <KebabSwitches.LetterQuote.ArchotechStructuresAbandoned>Archotech structures abandoned</KebabSwitches.LetterQuote.ArchotechStructuresAbandoned>
-  <KebabSwitches.LetterQuote.BecameAdult>became an adult</KebabSwitches.LetterQuote.BecameAdult>
-  <KebabSwitches.LetterQuote.BecameChild>became a child</KebabSwitches.LetterQuote.BecameChild>
-  <KebabSwitches.LetterQuote.BestowingCeremonyExpired>Bestowing ceremony expired</KebabSwitches.LetterQuote.BestowingCeremonyExpired>
-  <KebabSwitches.LetterQuote.BestowingCeremonyTitleUpdated>'s title changed</KebabSwitches.LetterQuote.BestowingCeremonyTitleUpdated>
-  <KebabSwitches.LetterQuote.BossgroupArrived>arrived</KebabSwitches.LetterQuote.BossgroupArrived>
-  <KebabSwitches.LetterQuote.BossgroupCallerUnlocked>Summon possible</KebabSwitches.LetterQuote.BossgroupCallerUnlocked>
-  <KebabSwitches.LetterQuote.BossgroupSummoned>summoned</KebabSwitches.LetterQuote.BossgroupSummoned>
-  <KebabSwitches.LetterQuote.CommsConsoleSpawned>Summon available</KebabSwitches.LetterQuote.CommsConsoleSpawned>
-  <KebabSwitches.LetterQuote.ConnectedTreeDestroyed>Connected destroyed</KebabSwitches.LetterQuote.ConnectedTreeDestroyed>
-  <KebabSwitches.LetterQuote.ConvertIdeoAttempt_Success>Conversion</KebabSwitches.LetterQuote.ConvertIdeoAttempt_Success>
-  <KebabSwitches.LetterQuote.EnslavementSuccess>Enslaved</KebabSwitches.LetterQuote.EnslavementSuccess>
-  <KebabSwitches.LetterQuote.EntityDiscovery>New research available</KebabSwitches.LetterQuote.EntityDiscovery>
-  <KebabSwitches.LetterQuote.GainedRoyalTitle>title gained:</KebabSwitches.LetterQuote.GainedRoyalTitle>
-  <KebabSwitches.LetterQuote.GenesImplanted>Genes reimplanted</KebabSwitches.LetterQuote.GenesImplanted>
-  <KebabSwitches.LetterQuote.GrandSlaveEscape>Grand slave escape</KebabSwitches.LetterQuote.GrandSlaveEscape>
-  <KebabSwitches.LetterQuote.GrandSlaveRebellion>Grand slave rebellion</KebabSwitches.LetterQuote.GrandSlaveRebellion>
-  <KebabSwitches.LetterQuote.InvoluntaryDeathrest>Involuntary deathrest</KebabSwitches.LetterQuote.InvoluntaryDeathrest>
-  <KebabSwitches.LetterQuote.LastHackerLost>Last hacker lost</KebabSwitches.LetterQuote.LastHackerLost>
-  <KebabSwitches.LetterQuote.LocalSlaveEscape>Local slave escape</KebabSwitches.LetterQuote.LocalSlaveEscape>
-  <KebabSwitches.LetterQuote.LocalSlaveRebellion>Local slave rebellion</KebabSwitches.LetterQuote.LocalSlaveRebellion>
-  <KebabSwitches.LetterQuote.LostRoyalTitle>title lost:</KebabSwitches.LetterQuote.LostRoyalTitle>
-  <KebabSwitches.LetterQuote.MechanitorCasketFound>Mechanitor casket found</KebabSwitches.LetterQuote.MechanitorCasketFound>
-  <KebabSwitches.LetterQuote.MechanitorCasketOpened>'s mechlink available</KebabSwitches.LetterQuote.MechanitorCasketOpened>
-  <KebabSwitches.LetterQuote.MechlinkAvailable>Mechlink available</KebabSwitches.LetterQuote.MechlinkAvailable>
-  <KebabSwitches.LetterQuote.MechlinkInstalled>Mechlink installed</KebabSwitches.LetterQuote.MechlinkInstalled>
-  <KebabSwitches.LetterQuote.MechsFeral>Mech(s) gone feral</KebabSwitches.LetterQuote.MechsFeral>
-  <KebabSwitches.LetterQuote.NewPrimaryIdeo>Primary ideoligion changed</KebabSwitches.LetterQuote.NewPrimaryIdeo>
-  <KebabSwitches.LetterQuote.PawnConnected>connection</KebabSwitches.LetterQuote.PawnConnected>
-  <KebabSwitches.LetterQuote.PsylinkLevelGained>Psylink gained</KebabSwitches.LetterQuote.PsylinkLevelGained>
-  <KebabSwitches.LetterQuote.RandomDecree>issues decree</KebabSwitches.LetterQuote.RandomDecree>
-  <KebabSwitches.LetterQuote.ReformIdeo>Reform ideoligion</KebabSwitches.LetterQuote.ReformIdeo>
-  <KebabSwitches.LetterQuote.RegenerationComa>Regeneration coma</KebabSwitches.LetterQuote.RegenerationComa>
-  <KebabSwitches.LetterQuote.RelicDestroyed>Relic destroyed</KebabSwitches.LetterQuote.RelicDestroyed>
-  <KebabSwitches.LetterQuote.RelicFound>Relic found</KebabSwitches.LetterQuote.RelicFound>
-  <KebabSwitches.LetterQuote.RelicLost>Relic lost</KebabSwitches.LetterQuote.RelicLost>
-  <KebabSwitches.LetterQuote.RelicsCollected>Relics collected</KebabSwitches.LetterQuote.RelicsCollected>
-  <KebabSwitches.LetterQuote.RewardsForNewTitle>Title rewards</KebabSwitches.LetterQuote.RewardsForNewTitle>
+  <KebabSwitches.LetterQuote.ColonistPregnancyLaborLabel>Начались схватки!</KebabSwitches.LetterQuote.ColonistPregnancyLaborLabel>
+  <KebabSwitches.LetterQuote.Adopted>Принят в поселение</KebabSwitches.LetterQuote.Adopted>
+  <KebabSwitches.LetterQuote.ArchonexusStructureResearched>Изучено</KebabSwitches.LetterQuote.ArchonexusStructureResearched>
+  <KebabSwitches.LetterQuote.ArchonexusWealthReached>Задание доступно</KebabSwitches.LetterQuote.ArchonexusWealthReached>
+  <KebabSwitches.LetterQuote.ArchotechStructuresAbandoned>Сооружения архотеков покинуты</KebabSwitches.LetterQuote.ArchotechStructuresAbandoned>
+  <KebabSwitches.LetterQuote.BecameAdult>Становится взрослым</KebabSwitches.LetterQuote.BecameAdult>
+  <KebabSwitches.LetterQuote.BecameChild>Становится ребёнком</KebabSwitches.LetterQuote.BecameChild>
+  <KebabSwitches.LetterQuote.BestowingCeremonyExpired>Время церемонии истекло</KebabSwitches.LetterQuote.BestowingCeremonyExpired>
+  <KebabSwitches.LetterQuote.BestowingCeremonyTitleUpdated>Титул изменён</KebabSwitches.LetterQuote.BestowingCeremonyTitleUpdated>
+  <KebabSwitches.LetterQuote.BossgroupArrived>Прибытие</KebabSwitches.LetterQuote.BossgroupArrived>
+  <KebabSwitches.LetterQuote.BossgroupCallerUnlocked>Доступен призыв</KebabSwitches.LetterQuote.BossgroupCallerUnlocked>
+  <KebabSwitches.LetterQuote.BossgroupSummoned>Призыв</KebabSwitches.LetterQuote.BossgroupSummoned>
+  <KebabSwitches.LetterQuote.CommsConsoleSpawned>Доступен призыв</KebabSwitches.LetterQuote.CommsConsoleSpawned>
+  <KebabSwitches.LetterQuote.ConnectedTreeDestroyed>Связанное древо уничтожено</KebabSwitches.LetterQuote.ConnectedTreeDestroyed>
+  <KebabSwitches.LetterQuote.ConvertIdeoAttempt_Success>Обращение</KebabSwitches.LetterQuote.ConvertIdeoAttempt_Success>
+  <KebabSwitches.LetterQuote.EnslavementSuccess>Порабощение</KebabSwitches.LetterQuote.EnslavementSuccess>
+  <KebabSwitches.LetterQuote.EntityDiscovery>Доступны новые исследования</KebabSwitches.LetterQuote.EntityDiscovery>
+  <KebabSwitches.LetterQuote.GainedRoyalTitle>Принят титул</KebabSwitches.LetterQuote.GainedRoyalTitle>
+  <KebabSwitches.LetterQuote.GenesImplanted>Гены вживлены</KebabSwitches.LetterQuote.GenesImplanted>
+  <KebabSwitches.LetterQuote.GrandSlaveEscape>Массовый побег рабов</KebabSwitches.LetterQuote.GrandSlaveEscape>
+  <KebabSwitches.LetterQuote.GrandSlaveRebellion>Массовое восстание рабов</KebabSwitches.LetterQuote.GrandSlaveRebellion>
+  <KebabSwitches.LetterQuote.InvoluntaryDeathrest>Непроизвольный торпор</KebabSwitches.LetterQuote.InvoluntaryDeathrest>
+  <KebabSwitches.LetterQuote.LastHackerLost>Последний хакер потерян</KebabSwitches.LetterQuote.LastHackerLost>
+  <KebabSwitches.LetterQuote.LocalSlaveEscape>Побег рабов</KebabSwitches.LetterQuote.LocalSlaveEscape>
+  <KebabSwitches.LetterQuote.LocalSlaveRebellion>Восстание рабов</KebabSwitches.LetterQuote.LocalSlaveRebellion>
+  <KebabSwitches.LetterQuote.LostRoyalTitle>Потерян титул</KebabSwitches.LetterQuote.LostRoyalTitle>
+  <KebabSwitches.LetterQuote.MechanitorCasketFound>Найден саркофаг механитора</KebabSwitches.LetterQuote.MechanitorCasketFound>
+  <KebabSwitches.LetterQuote.MechanitorCasketOpened>Обнаружен мехлинк</KebabSwitches.LetterQuote.MechanitorCasketOpened>
+  <KebabSwitches.LetterQuote.MechlinkAvailable>Доступен мехлинк</KebabSwitches.LetterQuote.MechlinkAvailable>
+  <KebabSwitches.LetterQuote.MechlinkInstalled>Мехлинк установлен</KebabSwitches.LetterQuote.MechlinkInstalled>
+  <KebabSwitches.LetterQuote.MechsFeral>Механоиды одичали</KebabSwitches.LetterQuote.MechsFeral>
+  <KebabSwitches.LetterQuote.NewPrimaryIdeo>Основная идеолигия изменена</KebabSwitches.LetterQuote.NewPrimaryIdeo>
+  <KebabSwitches.LetterQuote.PawnConnected>Связь с древом</KebabSwitches.LetterQuote.PawnConnected>
+  <KebabSwitches.LetterQuote.PsylinkLevelGained>Установлена пси-связь</KebabSwitches.LetterQuote.PsylinkLevelGained>
+  <KebabSwitches.LetterQuote.RandomDecree>Издаёт указ</KebabSwitches.LetterQuote.RandomDecree>
+  <KebabSwitches.LetterQuote.ReformIdeo>Реформация идеолигии</KebabSwitches.LetterQuote.ReformIdeo>
+  <KebabSwitches.LetterQuote.RegenerationComa>Регенеративная кома</KebabSwitches.LetterQuote.RegenerationComa>
+  <KebabSwitches.LetterQuote.RelicDestroyed>Реликвия уничтожена</KebabSwitches.LetterQuote.RelicDestroyed>
+  <KebabSwitches.LetterQuote.RelicFound>Реликвия найдена</KebabSwitches.LetterQuote.RelicFound>
+  <KebabSwitches.LetterQuote.RelicLost>Реликвия потеряна</KebabSwitches.LetterQuote.RelicLost>
+  <KebabSwitches.LetterQuote.RelicsCollected>Коллекция собрана</KebabSwitches.LetterQuote.RelicsCollected>
+  <KebabSwitches.LetterQuote.RewardsForNewTitle>Награда за титул</KebabSwitches.LetterQuote.RewardsForNewTitle>
   <KebabSwitches.LetterQuote.RoleActive>Роль доступна</KebabSwitches.LetterQuote.RoleActive>
-  <KebabSwitches.LetterQuote.RoleActiveDesc>The number of s in your colony has reached . You can now ...</KebabSwitches.LetterQuote.RoleActiveDesc>
+  <KebabSwitches.LetterQuote.RoleActiveDesc>Можно назначить роль</KebabSwitches.LetterQuote.RoleActiveDesc>
   <KebabSwitches.LetterQuote.RoleInactive>Роль недоступна</KebabSwitches.LetterQuote.RoleInactive>
-  <KebabSwitches.LetterQuote.RoleInactiveDesc>Number of s in your colony fell to . role is no longer ac...</KebabSwitches.LetterQuote.RoleInactiveDesc>
-  <KebabSwitches.LetterQuote.RoleLost>'s role lost</KebabSwitches.LetterQuote.RoleLost>
-  <KebabSwitches.LetterQuote.SanguophageWaitingToReimplant>Xenogerm implantation</KebabSwitches.LetterQuote.SanguophageWaitingToReimplant>
-  <KebabSwitches.LetterQuote.ShamblerAnimalsArrived>shamblers</KebabSwitches.LetterQuote.ShamblerAnimalsArrived>
-  <KebabSwitches.LetterQuote.ShamblerArrived>Shambler approaches</KebabSwitches.LetterQuote.ShamblerArrived>
-  <KebabSwitches.LetterQuote.ShamblerSwarmArrived>Shamblers approach</KebabSwitches.LetterQuote.ShamblerSwarmArrived>
-  <KebabSwitches.LetterQuote.ShuttleCrashed>Shuttle crashed</KebabSwitches.LetterQuote.ShuttleCrashed>
-  <KebabSwitches.LetterQuote.SingleSlaveEscape>Slave escape</KebabSwitches.LetterQuote.SingleSlaveEscape>
-  <KebabSwitches.LetterQuote.SingleSlaveRebellion>Slave rebellion</KebabSwitches.LetterQuote.SingleSlaveRebellion>
-  <KebabSwitches.LetterQuote.SpacedroneIncoming>Spacedrone incoming</KebabSwitches.LetterQuote.SpacedroneIncoming>
-  <KebabSwitches.LetterQuote.SurpriseReinforcements>Surprise reinforcements!</KebabSwitches.LetterQuote.SurpriseReinforcements>
-  <KebabSwitches.LetterQuote.ThirdTrimester>'s baby prep</KebabSwitches.LetterQuote.ThirdTrimester>
-  <KebabSwitches.LetterQuote.TributeCollectorArrival>Royal tribute collector</KebabSwitches.LetterQuote.TributeCollectorArrival>
-  <KebabSwitches.LetterQuote.WandererJoinsAbasia>Transport pod crash:</KebabSwitches.LetterQuote.WandererJoinsAbasia>
-  <KebabSwitches.LetterQuote.XenogermOrderedImplanted>Xenogerm implantation ordered</KebabSwitches.LetterQuote.XenogermOrderedImplanted>
-  <KebabSwitches.LetterQuote.LawViolationDetectedLabel>Lawbreaker:</KebabSwitches.LetterQuote.LawViolationDetectedLabel>
-  <KebabSwitches.LetterQuote.PsychicBondCreatedLovinLabel>Psychic bond</KebabSwitches.LetterQuote.PsychicBondCreatedLovinLabel>
-  <KebabSwitches.LetterQuote.TitleHeirLostLabel>Heir lost</KebabSwitches.LetterQuote.TitleHeirLostLabel>
-  <KebabSwitches.LetterQuote.ChimerasAttackingLabel>Chimeras attacking</KebabSwitches.LetterQuote.ChimerasAttackingLabel>
-  <KebabSwitches.LetterQuote.GrayFleshDiscoveredLabel>Gray flesh</KebabSwitches.LetterQuote.GrayFleshDiscoveredLabel>
-  <KebabSwitches.LetterQuote.CorpseDisappeared>Corpse disappearance</KebabSwitches.LetterQuote.CorpseDisappeared>
-  <KebabSwitches.LetterQuote.CorpseReappeared>Corpse appearance</KebabSwitches.LetterQuote.CorpseReappeared>
-  <KebabSwitches.LetterQuote.DeathPallEnded>Death pall clearing</KebabSwitches.LetterQuote.DeathPallEnded>
-  <KebabSwitches.LetterQuote.DreadmeldWarning>Squirming sounds</KebabSwitches.LetterQuote.DreadmeldWarning>
-  <KebabSwitches.LetterQuote.EscapingFromHoldingPlatform>Entity escape</KebabSwitches.LetterQuote.EscapingFromHoldingPlatform>
-  <KebabSwitches.LetterQuote.FleshmassHeartDestroyed>Fleshmass heart defeated</KebabSwitches.LetterQuote.FleshmassHeartDestroyed>
-  <KebabSwitches.LetterQuote.FleshTentacleAttack>Flesh tentacle attack</KebabSwitches.LetterQuote.FleshTentacleAttack>
-  <KebabSwitches.LetterQuote.FloorEtchingRamblings>Floor etchings</KebabSwitches.LetterQuote.FloorEtchingRamblings>
-  <KebabSwitches.LetterQuote.FloorEtchings>Floor etchings</KebabSwitches.LetterQuote.FloorEtchings>
-  <KebabSwitches.LetterQuote.GateClosing>Pit gate closing</KebabSwitches.LetterQuote.GateClosing>
-  <KebabSwitches.LetterQuote.GateEntered>Fleshbeast lair</KebabSwitches.LetterQuote.GateEntered>
-  <KebabSwitches.LetterQuote.GoldenCubeComa>Cube coma:</KebabSwitches.LetterQuote.GoldenCubeComa>
-  <KebabSwitches.LetterQuote.GrayPallDescending>Gray pall</KebabSwitches.LetterQuote.GrayPallDescending>
-  <KebabSwitches.LetterQuote.LabyrinthExit>Colonists returned</KebabSwitches.LetterQuote.LabyrinthExit>
-  <KebabSwitches.LetterQuote.LinkingRitualCompleted>Linking ritual completed</KebabSwitches.LetterQuote.LinkingRitualCompleted>
-  <KebabSwitches.LetterQuote.ObeliskDiscovered>Warped obelisk</KebabSwitches.LetterQuote.ObeliskDiscovered>
-  <KebabSwitches.LetterQuote.PawnHypnotized>hypnotized</KebabSwitches.LetterQuote.PawnHypnotized>
-  <KebabSwitches.LetterQuote.RevenantEmergence>Revenant emergence</KebabSwitches.LetterQuote.RevenantEmergence>
-  <KebabSwitches.LetterQuote.RevenantKilled>Revenant killed</KebabSwitches.LetterQuote.RevenantKilled>
-  <KebabSwitches.LetterQuote.RevenantRevealed>Revenant attack</KebabSwitches.LetterQuote.RevenantRevealed>
-  <KebabSwitches.LetterQuote.RevenantSmearDiscovered>Revenant smear discovered</KebabSwitches.LetterQuote.RevenantSmearDiscovered>
-  <KebabSwitches.LetterQuote.SightstealerHowl>Sightstealer shrieks</KebabSwitches.LetterQuote.SightstealerHowl>
-  <KebabSwitches.LetterQuote.SightstealerHowlBig>Sightstealer howling</KebabSwitches.LetterQuote.SightstealerHowlBig>
-  <KebabSwitches.LetterQuote.SightstealerRevealed>Sightstealer revealed</KebabSwitches.LetterQuote.SightstealerRevealed>
-  <KebabSwitches.LetterQuote.UndercaveCollapsing>Undercave unstable</KebabSwitches.LetterQuote.UndercaveCollapsing>
-  <KebabSwitches.LetterQuote.MetalhorrorReawakeningLabel>Metalhorrors awakening</KebabSwitches.LetterQuote.MetalhorrorReawakeningLabel>
-  <KebabSwitches.LetterQuote.RevenantFleshChunkLabel>Revenant flesh chunk</KebabSwitches.LetterQuote.RevenantFleshChunkLabel>
-  <KebabSwitches.LetterQuote.RevenantSeenLabel>Revenant seen</KebabSwitches.LetterQuote.RevenantSeenLabel>
-  <KebabSwitches.LetterQuote.SurgicallyInspectedLabel>Surgical inspection results</KebabSwitches.LetterQuote.SurgicallyInspectedLabel>
+  <KebabSwitches.LetterQuote.RoleInactiveDesc>Роль больше не доступна</KebabSwitches.LetterQuote.RoleInactiveDesc>
+  <KebabSwitches.LetterQuote.RoleLost>Роль потеряна</KebabSwitches.LetterQuote.RoleLost>
+  <KebabSwitches.LetterQuote.SanguophageWaitingToReimplant>Вживление ксеносемени</KebabSwitches.LetterQuote.SanguophageWaitingToReimplant>
+  <KebabSwitches.LetterQuote.ShamblerAnimalsArrived>Шамблеры</KebabSwitches.LetterQuote.ShamblerAnimalsArrived>
+  <KebabSwitches.LetterQuote.ShamblerArrived>Приближается шамблер</KebabSwitches.LetterQuote.ShamblerArrived>
+  <KebabSwitches.LetterQuote.ShamblerSwarmArrived>Приближаются шамблеры</KebabSwitches.LetterQuote.ShamblerSwarmArrived>
+  <KebabSwitches.LetterQuote.ShuttleCrashed>Разбился челнок</KebabSwitches.LetterQuote.ShuttleCrashed>
+  <KebabSwitches.LetterQuote.SingleSlaveEscape>Побег раба</KebabSwitches.LetterQuote.SingleSlaveEscape>
+  <KebabSwitches.LetterQuote.SingleSlaveRebellion>Восстание раба</KebabSwitches.LetterQuote.SingleSlaveRebellion>
+  <KebabSwitches.LetterQuote.SpacedroneIncoming>Приближается космический дрон</KebabSwitches.LetterQuote.SpacedroneIncoming>
+  <KebabSwitches.LetterQuote.SurpriseReinforcements>Подкрепления!</KebabSwitches.LetterQuote.SurpriseReinforcements>
+  <KebabSwitches.LetterQuote.ThirdTrimester>Скоро родит</KebabSwitches.LetterQuote.ThirdTrimester>
+  <KebabSwitches.LetterQuote.TributeCollectorArrival>Имперский сборщик податей</KebabSwitches.LetterQuote.TributeCollectorArrival>
+  <KebabSwitches.LetterQuote.WandererJoinsAbasia>Крушение капсулы</KebabSwitches.LetterQuote.WandererJoinsAbasia>
+  <KebabSwitches.LetterQuote.XenogermOrderedImplanted>Назначено вживление ксеносемени</KebabSwitches.LetterQuote.XenogermOrderedImplanted>
+  <KebabSwitches.LetterQuote.LawViolationDetectedLabel>Нарушитель</KebabSwitches.LetterQuote.LawViolationDetectedLabel>
+  <KebabSwitches.LetterQuote.PsychicBondCreatedLovinLabel>Психическая связь</KebabSwitches.LetterQuote.PsychicBondCreatedLovinLabel>
+  <KebabSwitches.LetterQuote.TitleHeirLostLabel>Наследник умер</KebabSwitches.LetterQuote.TitleHeirLostLabel>
+  <KebabSwitches.LetterQuote.ChimerasAttackingLabel>Химеры атакуют</KebabSwitches.LetterQuote.ChimerasAttackingLabel>
+  <KebabSwitches.LetterQuote.GrayFleshDiscoveredLabel>Серая плоть</KebabSwitches.LetterQuote.GrayFleshDiscoveredLabel>
+  <KebabSwitches.LetterQuote.CorpseDisappeared>Исчезновение трупа</KebabSwitches.LetterQuote.CorpseDisappeared>
+  <KebabSwitches.LetterQuote.CorpseReappeared>Появление трупа</KebabSwitches.LetterQuote.CorpseReappeared>
+  <KebabSwitches.LetterQuote.DeathPallEnded>Пелена смерти спадает</KebabSwitches.LetterQuote.DeathPallEnded>
+  <KebabSwitches.LetterQuote.DreadmeldWarning>Звуки шевеления</KebabSwitches.LetterQuote.DreadmeldWarning>
+  <KebabSwitches.LetterQuote.EscapingFromHoldingPlatform>Побег твари</KebabSwitches.LetterQuote.EscapingFromHoldingPlatform>
+  <KebabSwitches.LetterQuote.FleshmassHeartDestroyed>Сердце биомассы побеждено</KebabSwitches.LetterQuote.FleshmassHeartDestroyed>
+  <KebabSwitches.LetterQuote.FleshTentacleAttack>Атака щупальца из биомассы</KebabSwitches.LetterQuote.FleshTentacleAttack>
+  <KebabSwitches.LetterQuote.FloorEtchingRamblings>Надпись на земле</KebabSwitches.LetterQuote.FloorEtchingRamblings>
+  <KebabSwitches.LetterQuote.FloorEtchings>Надпись на земле</KebabSwitches.LetterQuote.FloorEtchings>
+  <KebabSwitches.LetterQuote.GateClosing>Хтонические врата закрываются</KebabSwitches.LetterQuote.GateClosing>
+  <KebabSwitches.LetterQuote.GateEntered>Логово биошматов</KebabSwitches.LetterQuote.GateEntered>
+  <KebabSwitches.LetterQuote.GoldenCubeComa>Кубическая кома</KebabSwitches.LetterQuote.GoldenCubeComa>
+  <KebabSwitches.LetterQuote.GrayPallDescending>Серая пелена</KebabSwitches.LetterQuote.GrayPallDescending>
+  <KebabSwitches.LetterQuote.LabyrinthExit>Поселенцы вернулись</KebabSwitches.LetterQuote.LabyrinthExit>
+  <KebabSwitches.LetterQuote.LinkingRitualCompleted>Ритуал связывания завершён</KebabSwitches.LetterQuote.LinkingRitualCompleted>
+  <KebabSwitches.LetterQuote.ObeliskDiscovered>Кривой обелиск</KebabSwitches.LetterQuote.ObeliskDiscovered>
+  <KebabSwitches.LetterQuote.PawnHypnotized>Под гипнозом</KebabSwitches.LetterQuote.PawnHypnotized>
+  <KebabSwitches.LetterQuote.RevenantEmergence>Появление ревенанта</KebabSwitches.LetterQuote.RevenantEmergence>
+  <KebabSwitches.LetterQuote.RevenantKilled>Ревенант убит</KebabSwitches.LetterQuote.RevenantKilled>
+  <KebabSwitches.LetterQuote.RevenantRevealed>Атака ревенанта</KebabSwitches.LetterQuote.RevenantRevealed>
+  <KebabSwitches.LetterQuote.RevenantSmearDiscovered>Найдено пятно ревенанта</KebabSwitches.LetterQuote.RevenantSmearDiscovered>
+  <KebabSwitches.LetterQuote.SightstealerHowl>Крик взглядокрада</KebabSwitches.LetterQuote.SightstealerHowl>
+  <KebabSwitches.LetterQuote.SightstealerHowlBig>Вой взглядокрадов</KebabSwitches.LetterQuote.SightstealerHowlBig>
+  <KebabSwitches.LetterQuote.SightstealerRevealed>Взглядокрад раскрыт</KebabSwitches.LetterQuote.SightstealerRevealed>
+  <KebabSwitches.LetterQuote.UndercaveCollapsing>Подвратная пещера неустойчива</KebabSwitches.LetterQuote.UndercaveCollapsing>
+  <KebabSwitches.LetterQuote.MetalhorrorReawakeningLabel>Пробуждение металлической жути</KebabSwitches.LetterQuote.MetalhorrorReawakeningLabel>
+  <KebabSwitches.LetterQuote.RevenantFleshChunkLabel>Кусок плоти ревенанта</KebabSwitches.LetterQuote.RevenantFleshChunkLabel>
+  <KebabSwitches.LetterQuote.RevenantSeenLabel>Ревенант замечен</KebabSwitches.LetterQuote.RevenantSeenLabel>
+  <KebabSwitches.LetterQuote.SurgicallyInspectedLabel>Результаты хирургической диагностики</KebabSwitches.LetterQuote.SurgicallyInspectedLabel>
   <KebabSwitches.LetterQuote.UnnaturalHealingLabel>Неестественное исцеление</KebabSwitches.LetterQuote.UnnaturalHealingLabel>
   <KebabSwitches.LetterQuote.Accident>Инцидент</KebabSwitches.LetterQuote.Accident>
   <KebabSwitches.LetterQuote.FallenMonolith>Упавший монолит</KebabSwitches.LetterQuote.FallenMonolith>

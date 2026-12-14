@@ -153,6 +153,14 @@
   <KebabTweaks.Patch.MonumentMaterialOnMap>Monument Material Patch</KebabTweaks.Patch.MonumentMaterialOnMap>
   <KebabTweaks.Patch.MonumentMaterialOnMap.Tooltip>When you choose materials for a monument, a floor or material is hidden if every item it needs is missing from the map. If you have at least one of any required item, it stays in the list, even when that is not enough to finish one tile.</KebabTweaks.Patch.MonumentMaterialOnMap.Tooltip>
 
+  <KebabTweaks.Patch.WorkTabSearch>Work Tab Search Patch</KebabTweaks.Patch.WorkTabSearch>
+  <KebabTweaks.Patch.WorkTabSearch.Tooltip>On the Work tab, typed text hides work columns that do not match. A work column stays if its own name, its hover text, or one of its sub-works matches. Columns that are not work stay visible.</KebabTweaks.Patch.WorkTabSearch.Tooltip>
+  <KebabTweaks.WorkTabSearch.ClearHotkey>Add hotkeys to clear the priority of a colonist or a work</KebabTweaks.WorkTabSearch.ClearHotkey>
+  <KebabTweaks.WorkTabSearch.ClearHotkey.Tooltip>Adds Ctrl+right-click. It works only while hovering a colony colonist or a work column on the Work tab, and it clears every priority. It also adds a line to Work Tab header tooltips.</KebabTweaks.WorkTabSearch.ClearHotkey.Tooltip>
+  <KebabTweaks.WorkTabSearch.ClearHotkey.TipLine>Ctrl+right-click removes the priority from this column or row</KebabTweaks.WorkTabSearch.ClearHotkey.TipLine>
+  <KebabTweaks.WorkTabSearch.ScrollHotkey>Fix non-working hotkeys</KebabTweaks.WorkTabSearch.ScrollHotkey>
+  <KebabTweaks.WorkTabSearch.ScrollHotkey.Tooltip>Restores Shift+scroll while hovering a colony colonist or a work header. Scrolling the Work tab sideways no longer requires holding Shift.</KebabTweaks.WorkTabSearch.ScrollHotkey.Tooltip>
+
   <KebabTweaks.CompatibilityPatches>Compatibility patches</KebabTweaks.CompatibilityPatches>
   <KebabTweaks.Patch.WikiRim>ComP: [O21] WikiRim (Continued)</KebabTweaks.Patch.WikiRim>
   <KebabTweaks.Patch.WikiRim.PackageSuffix>Mlie.WikiRim</KebabTweaks.Patch.WikiRim.PackageSuffix>
