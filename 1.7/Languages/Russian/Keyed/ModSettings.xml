@@ -165,6 +165,15 @@
   <KebabTweaks.Patch.MonumentMaterialOnMap>[Simple Monument Quest] Monument Material</KebabTweaks.Patch.MonumentMaterialOnMap>
   <KebabTweaks.Patch.MonumentMaterialOnMap.Tooltip>При выборе материалов монумента пол или материал скрывается, если каждого нужного предмета на карте нет совсем. Если есть хотя бы один из нужных предметов, вариант остаётся в списке, даже когда этого не хватает на одну клетку.</KebabTweaks.Patch.MonumentMaterialOnMap.Tooltip>
 
+  <KebabTweaks.Patch.OverlayMaskFlammability>Overlay Mask: Flammability</KebabTweaks.Patch.OverlayMaskFlammability>
+  <KebabTweaks.Patch.OverlayMaskFlammability.Tooltip>Показывает, насколько легко загораются объекты и скорость, с которой раздувается пламя.</KebabTweaks.Patch.OverlayMaskFlammability.Tooltip>
+
+  <KebabTweaks.Patch.DevCompleteBill>Dev Complete Bill</KebabTweaks.Patch.DevCompleteBill>
+  <KebabTweaks.Patch.DevCompleteBill.Tooltip>Добавляет кнопку для завершения рецепта в верстаки в режиме разработчика.</KebabTweaks.Patch.DevCompleteBill.Tooltip>
+  <KebabTweaks.OverlayMaskFlammability.Toggle>Отображение воспламеняемости.
+
+Показывает, насколько легко загораются объекты и скорость, с которой раздувается пламя.</KebabTweaks.OverlayMaskFlammability.Toggle>
+
   <KebabTweaks.Patch.WorkTabSearch>[Work Tab] Search Improvement</KebabTweaks.Patch.WorkTabSearch>
   <KebabTweaks.Patch.WorkTabSearch.Tooltip>Добавляет поле поиска во вкладку «Работа». Несовпадающие колонки приоритетов скрываются при поиске.</KebabTweaks.Patch.WorkTabSearch.Tooltip>
   <KebabTweaks.WorkTabSearch.ClearHotkey>Добавить горячие клавиши на обнуление приоритета поселенца или работы</KebabTweaks.WorkTabSearch.ClearHotkey>
@@ -186,6 +195,43 @@
   <KebabTweaks.WorkTabSearch.ExtraPages.Tooltip>Добавляет кнопки перелистывания страниц во вкладку «Работа», если страниц больше 0, и указанное количество дополнительных страниц. Каждая страница содержит свои настройки вкладки «Работа», в том числе свои скрытые/отображаемые параметры, если настроить их после выбора страницы. Одновременно применяется только одна страница задач, которая выбрана в данный момент.</KebabTweaks.WorkTabSearch.ExtraPages.Tooltip>
   <KebabTweaks.WorkTabSearch.ExtraPagesAtStart>Дополнительные страницы на старте сценария</KebabTweaks.WorkTabSearch.ExtraPagesAtStart>
   <KebabTweaks.WorkTabSearch.ExtraPagesAtStart.Tooltip>При старте сценария ставит значение из этого поля в настройку выше.</KebabTweaks.WorkTabSearch.ExtraPagesAtStart.Tooltip>
+
+  <KebabTweaks.Patch.KebabStyleModSettings>Kebab Style Mod Settings</KebabTweaks.Patch.KebabStyleModSettings>
+  <KebabTweaks.Patch.KebabStyleModSettings.Tooltip>Применяет дизайн Kebab Tweaks к настройкам модов определенных версий.</KebabTweaks.Patch.KebabStyleModSettings.Tooltip>
+  <KebabTweaks.KebabStyle.WorkTab>Work Tab</KebabTweaks.KebabStyle.WorkTab>
+  <KebabTweaks.KebabStyle.WorkTab.Tooltip>Fluffy.WorkTab 1.7.0</KebabTweaks.KebabStyle.WorkTab.Tooltip>
+  <KebabTweaks.KebabStyle.Locks>Locks</KebabTweaks.KebabStyle.Locks>
+  <KebabTweaks.KebabStyle.Locks.Tooltip>avius.locks 3.1.2</KebabTweaks.KebabStyle.Locks.Tooltip>
+  <KebabTweaks.KebabStyle.Numbers>Numbers</KebabTweaks.KebabStyle.Numbers>
+  <KebabTweaks.KebabStyle.Numbers.Tooltip>Mehni.Numbers 1.1.0.0</KebabTweaks.KebabStyle.Numbers.Tooltip>
+  <KebabTweaks.KebabStyle.WhatsMissing>Whats Missing</KebabTweaks.KebabStyle.WhatsMissing>
+  <KebabTweaks.KebabStyle.WhatsMissing.Tooltip>Revolus.WhatsMissing 2020.4.25.1</KebabTweaks.KebabStyle.WhatsMissing.Tooltip>
+  <KebabTweaks.KebabStyle.UsefulMarks>UsefulMarks</KebabTweaks.KebabStyle.UsefulMarks>
+  <KebabTweaks.KebabStyle.UsefulMarks.Tooltip>Andromeda.UsefulMarks 3b38642940a8</KebabTweaks.KebabStyle.UsefulMarks.Tooltip>
+  <KebabTweaks.KebabStyle.AdaptiveStorage>Adaptive Storage Framework</KebabTweaks.KebabStyle.AdaptiveStorage>
+  <KebabTweaks.KebabStyle.AdaptiveStorage.Tooltip>adaptive.storage.framework 1.2.4.0</KebabTweaks.KebabStyle.AdaptiveStorage.Tooltip>
+  <KebabTweaks.KebabStyle.AlienRace>Alien Race</KebabTweaks.KebabStyle.AlienRace>
+  <KebabTweaks.KebabStyle.AlienRace.Tooltip>erdelf.HumanoidAlienRaces 1.0.0.0</KebabTweaks.KebabStyle.AlienRace.Tooltip>
+  <KebabTweaks.KebabStyle.AllowTool>Allow Tool</KebabTweaks.KebabStyle.AllowTool>
+  <KebabTweaks.KebabStyle.AllowTool.Tooltip>UnlimitedHugs.AllowTool 3.14.0</KebabTweaks.KebabStyle.AllowTool.Tooltip>
+  <KebabTweaks.KebabStyle.Androids>Androids</KebabTweaks.KebabStyle.Androids>
+  <KebabTweaks.KebabStyle.Androids.Tooltip>ChJees.Androids 1.0.0.0</KebabTweaks.KebabStyle.Androids.Tooltip>
+  <KebabTweaks.KebabStyle.AnimalTab>Animal Tab</KebabTweaks.KebabStyle.AnimalTab>
+  <KebabTweaks.KebabStyle.AnimalTab.Tooltip>Fluffy.AnimalTab 1.0.0.0</KebabTweaks.KebabStyle.AnimalTab.Tooltip>
+  <KebabTweaks.KebabStyle.AnimalControls>Animal Controls</KebabTweaks.KebabStyle.AnimalControls>
+  <KebabTweaks.KebabStyle.AnimalControls.Tooltip>avilmask.AnimalControls 1.0.0.0</KebabTweaks.KebabStyle.AnimalControls.Tooltip>
+  <KebabTweaks.KebabStyle.AnimalsAreFun>Animals Are fun! (Continued)</KebabTweaks.KebabStyle.AnimalsAreFun>
+  <KebabTweaks.KebabStyle.AnimalsAreFun.Tooltip>ColossalFossil.AnimalsAreFunContinued 1.6.5</KebabTweaks.KebabStyle.AnimalsAreFun.Tooltip>
+  <KebabTweaks.KebabStyle.AnimalsLogic>AnimalsLogic</KebabTweaks.KebabStyle.AnimalsLogic>
+  <KebabTweaks.KebabStyle.AnimalsLogic.Tooltip>Oblitus.AnimalsLogic 1.0.9839.25317</KebabTweaks.KebabStyle.AnimalsLogic.Tooltip>
+  <KebabTweaks.KebabStyle.EnergyTab>Energy Tab</KebabTweaks.KebabStyle.EnergyTab>
+  <KebabTweaks.KebabStyle.EnergyTab.Tooltip>glucocorticoid.energytab 1.0.0.0</KebabTweaks.KebabStyle.EnergyTab.Tooltip>
+  <KebabTweaks.KebabStyle.ModDiff>Mod Diff</KebabTweaks.KebabStyle.ModDiff>
+  <KebabTweaks.KebabStyle.ModDiff.Tooltip>name.krypt.rimworld.moddiff 1.0.0.0</KebabTweaks.KebabStyle.ModDiff.Tooltip>
+  <KebabTweaks.KebabStyle.Mending>Mending</KebabTweaks.KebabStyle.Mending>
+  <KebabTweaks.KebabStyle.Mending.Tooltip>notfood.MendAndRecycle 1eacac83d427</KebabTweaks.KebabStyle.Mending.Tooltip>
+  <KebabTweaks.KebabStyle.PrepareLanding>Prepare Landing</KebabTweaks.KebabStyle.PrepareLanding>
+  <KebabTweaks.KebabStyle.PrepareLanding.Tooltip>m00nl1ght.UnofficialUpdates.PrepareLanding 1.6.1</KebabTweaks.KebabStyle.PrepareLanding.Tooltip>
 
   <KebabTweaks.CompatibilityPatches>Патчи совместимости</KebabTweaks.CompatibilityPatches>
   <KebabTweaks.Patch.WikiRim>[WikiRim] Search Improvement</KebabTweaks.Patch.WikiRim>
@@ -268,6 +314,8 @@
   <KebabTweaks.Patch.CellDoorFix.Tooltip>Исправляет поведение, при котором животное, которое не проходит через ограду, само открывает дверь камеры.</KebabTweaks.Patch.CellDoorFix.Tooltip>
   <KebabTweaks.Patch.DevToolbarIconFix>Dev Toolbar Icon</KebabTweaks.Patch.DevToolbarIconFix>
   <KebabTweaks.Patch.DevToolbarIconFix.Tooltip>Исправляет ширину верхней панели режима разработчика.</KebabTweaks.Patch.DevToolbarIconFix.Tooltip>
+  <KebabTweaks.Patch.RenameEverythingSettingsSaveFix>[Rename Everything] Settings Save Fix</KebabTweaks.Patch.RenameEverythingSettingsSaveFix>
+  <KebabTweaks.Patch.RenameEverythingSettingsSaveFix.Tooltip>Пока открыты настройки Rename Everything, окно может перестать рисоваться, а лог заполняется ошибкой, что файл настроек занят. Окно остаётся открытым. Настройки по-прежнему сохраняются при закрытии окна.</KebabTweaks.Patch.RenameEverythingSettingsSaveFix.Tooltip>
 
   <KebabTweaks.Patch.BurnWeaponBillFix>Burn Weapon Bill</KebabTweaks.Patch.BurnWeaponBillFix>
   <KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>Задания «сжечь оружие», «сжечь одежду» и «сжечь наркотики» на горне, крематории, костре или яме для сжигания могут висеть без работы, даже если вещи на складе и радиус поиска задан. Фильтр эти вещи всё равно показывает. Красное число ингредиентов рядом с объёмом работ считает складские материалы и не учитывает оружие; из‑за него задание не считается пустым. Фикс даёт колонистам, которые уже работают на этих постройках, брать задания на сжигание.</KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>

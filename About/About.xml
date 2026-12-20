@@ -2,7 +2,7 @@
 <ModMetaData>
   <packageId>kebabebak.hsk.kebab.tweaks</packageId>
   <name>HSK kebab tweaks</name>
-  <modVersion>1.29</modVersion>
+  <modVersion>1.30</modVersion>
   <author>kebabebak</author>
   <supportedVersions>
     <li>1.7</li>
@@ -87,6 +87,16 @@ https://github.com/kebabebak/HSK-kebab-tweaks</description>
     <li>qwerty19106.researchtreesk</li>
     <li>SR.ModRimworld.RaidExtension</li>
     <li>avius.locks</li>
+    <li>Revolus.WhatsMissing</li>
+    <li>Andromeda.UsefulMarks</li>
+    <li>adaptive.storage.framework</li>
+    <li>erdelf.HumanoidAlienRaces</li>
+    <li>avilmask.AnimalControls</li>
+    <li>ColossalFossil.AnimalsAreFunContinued</li>
+    <li>Oblitus.AnimalsLogic</li>
+    <li>name.krypt.rimworld.moddiff</li>
+    <li>m00nl1ght.UnofficialUpdates.PrepareLanding</li>
+    <li>Mlie.XNDRenameEverything</li>
   </loadAfter>
   <incompatibleWith>
     <li>kebabebak.HSKKebabSwitches</li>
