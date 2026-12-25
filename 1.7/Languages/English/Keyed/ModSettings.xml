@@ -170,12 +170,14 @@
 
   <KebabTweaks.Patch.DevCompleteBill>Dev Complete Bill</KebabTweaks.Patch.DevCompleteBill>
   <KebabTweaks.Patch.DevCompleteBill.Tooltip>Adds a button that finishes a workbench recipe in developer mode.</KebabTweaks.Patch.DevCompleteBill.Tooltip>
+  <KebabTweaks.Patch.PetsSleepWithColonists>[HSK] Pets Sleep With Colonists</KebabTweaks.Patch.PetsSleepWithColonists>
+  <KebabTweaks.Patch.PetsSleepWithColonists.Tooltip>Extends the behavior where cats could sleep in a limited way at a colonist's feet. That desire is stronger and covers every smart pet no larger than a dog. The spot they can sleep on is also no longer limited to the foot of the bed.</KebabTweaks.Patch.PetsSleepWithColonists.Tooltip>
   <KebabTweaks.OverlayMaskFlammability.Toggle>Toggle flammability overlay.
 
 Shows how easily things catch fire and how fast the flame grows.</KebabTweaks.OverlayMaskFlammability.Toggle>
 
-  <KebabTweaks.Patch.WorkTabSearch>[Work Tab] Search Improvement</KebabTweaks.Patch.WorkTabSearch>
-  <KebabTweaks.Patch.WorkTabSearch.Tooltip>Adds a search field to the Work tab. Priority columns that do not match are hidden while searching.</KebabTweaks.Patch.WorkTabSearch.Tooltip>
+  <KebabTweaks.Patch.WorkTabSearch>[Work Tab] Features Improvement</KebabTweaks.Patch.WorkTabSearch>
+  <KebabTweaks.Patch.WorkTabSearch.Tooltip>Adds features to the Work tab: a multilingual search field, hiding columns, pages, resetting settings, and hotkeys.</KebabTweaks.Patch.WorkTabSearch.Tooltip>
   <KebabTweaks.WorkTabSearch.ClearHotkey>Add hotkeys to clear the priority of a colonist or a work</KebabTweaks.WorkTabSearch.ClearHotkey>
   <KebabTweaks.WorkTabSearch.ClearHotkey.Tooltip>Adds Ctrl+right-click. It works only while hovering a colony colonist or a work column on the Work tab, and it clears every task. It also adds a line to Work Tab header tooltips.</KebabTweaks.WorkTabSearch.ClearHotkey.Tooltip>
   <KebabTweaks.WorkTabSearch.ClearHotkey.TipLine>Ctrl+right-click removes the priority from this column or row</KebabTweaks.WorkTabSearch.ClearHotkey.TipLine>
@@ -232,6 +234,20 @@ Shows how easily things catch fire and how fast the flame grows.</KebabTweaks.Ov
   <KebabTweaks.KebabStyle.Mending.Tooltip>notfood.MendAndRecycle 1eacac83d427</KebabTweaks.KebabStyle.Mending.Tooltip>
   <KebabTweaks.KebabStyle.PrepareLanding>Prepare Landing</KebabTweaks.KebabStyle.PrepareLanding>
   <KebabTweaks.KebabStyle.PrepareLanding.Tooltip>m00nl1ght.UnofficialUpdates.PrepareLanding 1.6.1</KebabTweaks.KebabStyle.PrepareLanding.Tooltip>
+  <KebabTweaks.KebabStyle.CommunicableDiseases>Communicable Diseases</KebabTweaks.KebabStyle.CommunicableDiseases>
+  <KebabTweaks.KebabStyle.CommunicableDiseases.Tooltip>skyarkhangel.HSK 1.0.0.0</KebabTweaks.KebabStyle.CommunicableDiseases.Tooltip>
+  <KebabTweaks.KebabStyle.NicePlants>Nice Plants Menu</KebabTweaks.KebabStyle.NicePlants>
+  <KebabTweaks.KebabStyle.NicePlants.Tooltip>Andromeda.NicePlantsMenu 1.7.0.0</KebabTweaks.KebabStyle.NicePlants.Tooltip>
+  <KebabTweaks.KebabStyle.NonUnoPinata>Non Uno Pinata</KebabTweaks.KebabStyle.NonUnoPinata>
+  <KebabTweaks.KebabStyle.NonUnoPinata.Tooltip>avilmask.NonUnoPinata 1.0.0.0</KebabTweaks.KebabStyle.NonUnoPinata.Tooltip>
+  <KebabTweaks.KebabStyle.ResearchTree>Research Tree SK</KebabTweaks.KebabStyle.ResearchTree>
+  <KebabTweaks.KebabStyle.ResearchTree.Tooltip>qwerty19106.researchtreesk 3.17.533</KebabTweaks.KebabStyle.ResearchTree.Tooltip>
+  <KebabTweaks.KebabStyle.RWLayout>RWLayout</KebabTweaks.KebabStyle.RWLayout>
+  <KebabTweaks.KebabStyle.RWLayout.Tooltip>name.krypt.rimworld.rwlayout.alpha2 1.0.0.0</KebabTweaks.KebabStyle.RWLayout.Tooltip>
+  <KebabTweaks.KebabStyle.SnapOut>Snap Out!</KebabTweaks.KebabStyle.SnapOut>
+  <KebabTweaks.KebabStyle.SnapOut.Tooltip>weilbyte.snapout 0.9.1</KebabTweaks.KebabStyle.SnapOut.Tooltip>
+  <KebabTweaks.KebabStyle.ZiTools>ZiTools</KebabTweaks.KebabStyle.ZiTools>
+  <KebabTweaks.KebabStyle.ZiTools.Tooltip>maxzicode.dws.zitools 1.10.0.0</KebabTweaks.KebabStyle.ZiTools.Tooltip>
 
   <KebabTweaks.CompatibilityPatches>Compatibility patches</KebabTweaks.CompatibilityPatches>
   <KebabTweaks.Patch.WikiRim>[WikiRim] Search Improvement</KebabTweaks.Patch.WikiRim>
@@ -314,8 +330,10 @@ If this patch is on, the colonist can leave on their own when all of these are t
   <KebabTweaks.Patch.CellDoorFix.Tooltip>Fixes the behavior where an animal that cannot pass a fence opens a cell door by itself.</KebabTweaks.Patch.CellDoorFix.Tooltip>
   <KebabTweaks.Patch.DevToolbarIconFix>Dev Toolbar Icon</KebabTweaks.Patch.DevToolbarIconFix>
   <KebabTweaks.Patch.DevToolbarIconFix.Tooltip>Fixes the width of the top dev mode toolbar.</KebabTweaks.Patch.DevToolbarIconFix.Tooltip>
-  <KebabTweaks.Patch.RenameEverythingSettingsSaveFix>[Rename Everything] Settings Save Fix</KebabTweaks.Patch.RenameEverythingSettingsSaveFix>
-  <KebabTweaks.Patch.RenameEverythingSettingsSaveFix.Tooltip>While Rename Everything settings are open, the window can stop drawing and the log fills with an error that the settings file is in use. This keeps that window open. The settings are still saved when the window closes.</KebabTweaks.Patch.RenameEverythingSettingsSaveFix.Tooltip>
+  <KebabTweaks.Patch.RenameEverythingSettingsSaveFix>[Rename Everything] Settings Save</KebabTweaks.Patch.RenameEverythingSettingsSaveFix>
+  <KebabTweaks.Patch.RenameEverythingSettingsSaveFix.Tooltip>Fixes the Rename Everything settings window failing to draw.</KebabTweaks.Patch.RenameEverythingSettingsSaveFix.Tooltip>
+  <KebabTweaks.Patch.CommunicableDiseasesSettingsSave>[Communicable Diseases] Settings Save</KebabTweaks.Patch.CommunicableDiseasesSettingsSave>
+  <KebabTweaks.Patch.CommunicableDiseasesSettingsSave.Tooltip>Fixes the Communicable Diseases settings window failing to draw.</KebabTweaks.Patch.CommunicableDiseasesSettingsSave.Tooltip>
 
   <KebabTweaks.Patch.BurnWeaponBillFix>Burn Weapon Bill</KebabTweaks.Patch.BurnWeaponBillFix>
   <KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>Burn weapon, burn apparel, and burn drugs bills on a kiln, crematorium, campfire, or burn pit can sit unused even when the items are in storage and the search radius is set. The filter still lists those items. A red ingredient number next to work amount counts warehouse materials and ignores weapons; it does not mean the job cannot start. The fix lets the colonists who already work those buildings take the burn jobs.</KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>

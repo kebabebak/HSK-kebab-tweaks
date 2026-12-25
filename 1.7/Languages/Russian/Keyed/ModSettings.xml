@@ -170,12 +170,14 @@
 
   <KebabTweaks.Patch.DevCompleteBill>Dev Complete Bill</KebabTweaks.Patch.DevCompleteBill>
   <KebabTweaks.Patch.DevCompleteBill.Tooltip>Добавляет кнопку для завершения рецепта в верстаки в режиме разработчика.</KebabTweaks.Patch.DevCompleteBill.Tooltip>
+  <KebabTweaks.Patch.PetsSleepWithColonists>[HSK] Pets Sleep With Colonists</KebabTweaks.Patch.PetsSleepWithColonists>
+  <KebabTweaks.Patch.PetsSleepWithColonists.Tooltip>Расширяет поведение, при котором кошки могли ограниченно спать у ног колониста - это желание увеличено и распространяется на всех умных питомцев размером не больше собаки. Также доступное для сна место больше не ограничивается нижней частью кровати.</KebabTweaks.Patch.PetsSleepWithColonists.Tooltip>
   <KebabTweaks.OverlayMaskFlammability.Toggle>Отображение воспламеняемости.
 
 Показывает, насколько легко загораются объекты и скорость, с которой раздувается пламя.</KebabTweaks.OverlayMaskFlammability.Toggle>
 
-  <KebabTweaks.Patch.WorkTabSearch>[Work Tab] Search Improvement</KebabTweaks.Patch.WorkTabSearch>
-  <KebabTweaks.Patch.WorkTabSearch.Tooltip>Добавляет поле поиска во вкладку «Работа». Несовпадающие колонки приоритетов скрываются при поиске.</KebabTweaks.Patch.WorkTabSearch.Tooltip>
+  <KebabTweaks.Patch.WorkTabSearch>[Work Tab] Features Improvement</KebabTweaks.Patch.WorkTabSearch>
+  <KebabTweaks.Patch.WorkTabSearch.Tooltip>Добавляет функции во вкладку «Работа»: мультиязыковое поле поиска, скрытие колонок, страницы, сброс настроек, горячие клавиши.</KebabTweaks.Patch.WorkTabSearch.Tooltip>
   <KebabTweaks.WorkTabSearch.ClearHotkey>Добавить горячие клавиши на обнуление приоритета поселенца или работы</KebabTweaks.WorkTabSearch.ClearHotkey>
   <KebabTweaks.WorkTabSearch.ClearHotkey.Tooltip>Добавляет комбинацию Ctrl+ПКМ, которая работает только при наведении на колониста поселения или столбец работы во вкладке «Работа», убирая все задачи. Также добавляет строку в подсказку к заголовкам Work Tab.</KebabTweaks.WorkTabSearch.ClearHotkey.Tooltip>
   <KebabTweaks.WorkTabSearch.ClearHotkey.TipLine>Ctrl+ПКМ удалит приоритет с этого столбца или строки</KebabTweaks.WorkTabSearch.ClearHotkey.TipLine>
@@ -232,6 +234,20 @@
   <KebabTweaks.KebabStyle.Mending.Tooltip>notfood.MendAndRecycle 1eacac83d427</KebabTweaks.KebabStyle.Mending.Tooltip>
   <KebabTweaks.KebabStyle.PrepareLanding>Prepare Landing</KebabTweaks.KebabStyle.PrepareLanding>
   <KebabTweaks.KebabStyle.PrepareLanding.Tooltip>m00nl1ght.UnofficialUpdates.PrepareLanding 1.6.1</KebabTweaks.KebabStyle.PrepareLanding.Tooltip>
+  <KebabTweaks.KebabStyle.CommunicableDiseases>Communicable Diseases</KebabTweaks.KebabStyle.CommunicableDiseases>
+  <KebabTweaks.KebabStyle.CommunicableDiseases.Tooltip>skyarkhangel.HSK 1.0.0.0</KebabTweaks.KebabStyle.CommunicableDiseases.Tooltip>
+  <KebabTweaks.KebabStyle.NicePlants>Nice Plants Menu</KebabTweaks.KebabStyle.NicePlants>
+  <KebabTweaks.KebabStyle.NicePlants.Tooltip>Andromeda.NicePlantsMenu 1.7.0.0</KebabTweaks.KebabStyle.NicePlants.Tooltip>
+  <KebabTweaks.KebabStyle.NonUnoPinata>Non Uno Pinata</KebabTweaks.KebabStyle.NonUnoPinata>
+  <KebabTweaks.KebabStyle.NonUnoPinata.Tooltip>avilmask.NonUnoPinata 1.0.0.0</KebabTweaks.KebabStyle.NonUnoPinata.Tooltip>
+  <KebabTweaks.KebabStyle.ResearchTree>Research Tree SK</KebabTweaks.KebabStyle.ResearchTree>
+  <KebabTweaks.KebabStyle.ResearchTree.Tooltip>qwerty19106.researchtreesk 3.17.533</KebabTweaks.KebabStyle.ResearchTree.Tooltip>
+  <KebabTweaks.KebabStyle.RWLayout>RWLayout</KebabTweaks.KebabStyle.RWLayout>
+  <KebabTweaks.KebabStyle.RWLayout.Tooltip>name.krypt.rimworld.rwlayout.alpha2 1.0.0.0</KebabTweaks.KebabStyle.RWLayout.Tooltip>
+  <KebabTweaks.KebabStyle.SnapOut>Snap Out!</KebabTweaks.KebabStyle.SnapOut>
+  <KebabTweaks.KebabStyle.SnapOut.Tooltip>weilbyte.snapout 0.9.1</KebabTweaks.KebabStyle.SnapOut.Tooltip>
+  <KebabTweaks.KebabStyle.ZiTools>ZiTools</KebabTweaks.KebabStyle.ZiTools>
+  <KebabTweaks.KebabStyle.ZiTools.Tooltip>maxzicode.dws.zitools 1.10.0.0</KebabTweaks.KebabStyle.ZiTools.Tooltip>
 
   <KebabTweaks.CompatibilityPatches>Патчи совместимости</KebabTweaks.CompatibilityPatches>
   <KebabTweaks.Patch.WikiRim>[WikiRim] Search Improvement</KebabTweaks.Patch.WikiRim>
@@ -314,8 +330,10 @@
   <KebabTweaks.Patch.CellDoorFix.Tooltip>Исправляет поведение, при котором животное, которое не проходит через ограду, само открывает дверь камеры.</KebabTweaks.Patch.CellDoorFix.Tooltip>
   <KebabTweaks.Patch.DevToolbarIconFix>Dev Toolbar Icon</KebabTweaks.Patch.DevToolbarIconFix>
   <KebabTweaks.Patch.DevToolbarIconFix.Tooltip>Исправляет ширину верхней панели режима разработчика.</KebabTweaks.Patch.DevToolbarIconFix.Tooltip>
-  <KebabTweaks.Patch.RenameEverythingSettingsSaveFix>[Rename Everything] Settings Save Fix</KebabTweaks.Patch.RenameEverythingSettingsSaveFix>
-  <KebabTweaks.Patch.RenameEverythingSettingsSaveFix.Tooltip>Пока открыты настройки Rename Everything, окно может перестать рисоваться, а лог заполняется ошибкой, что файл настроек занят. Окно остаётся открытым. Настройки по-прежнему сохраняются при закрытии окна.</KebabTweaks.Patch.RenameEverythingSettingsSaveFix.Tooltip>
+  <KebabTweaks.Patch.RenameEverythingSettingsSaveFix>[Rename Everything] Settings Save</KebabTweaks.Patch.RenameEverythingSettingsSaveFix>
+  <KebabTweaks.Patch.RenameEverythingSettingsSaveFix.Tooltip>Исправляет ошибку отрисовки окна настроек Rename Everything.</KebabTweaks.Patch.RenameEverythingSettingsSaveFix.Tooltip>
+  <KebabTweaks.Patch.CommunicableDiseasesSettingsSave>[Communicable Diseases] Settings Save</KebabTweaks.Patch.CommunicableDiseasesSettingsSave>
+  <KebabTweaks.Patch.CommunicableDiseasesSettingsSave.Tooltip>Исправляет ошибку отрисовки окна настроек Communicable Diseases.</KebabTweaks.Patch.CommunicableDiseasesSettingsSave.Tooltip>
 
   <KebabTweaks.Patch.BurnWeaponBillFix>Burn Weapon Bill</KebabTweaks.Patch.BurnWeaponBillFix>
   <KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>Задания «сжечь оружие», «сжечь одежду» и «сжечь наркотики» на горне, крематории, костре или яме для сжигания могут висеть без работы, даже если вещи на складе и радиус поиска задан. Фильтр эти вещи всё равно показывает. Красное число ингредиентов рядом с объёмом работ считает складские материалы и не учитывает оружие; из‑за него задание не считается пустым. Фикс даёт колонистам, которые уже работают на этих постройках, брать задания на сжигание.</KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>
