@@ -29,7 +29,7 @@
   <KebabTweaks.Patch.CatFloorSleep>[HSK] Cat Floor Sleep</KebabTweaks.Patch.CatFloorSleep>
   <KebabTweaks.Patch.CatFloorSleep.Tooltip>Fixes domestic cat floor LayDown reservation conflicts.</KebabTweaks.Patch.CatFloorSleep.Tooltip>
 
-  <KebabTweaks.Patch.ArmorRacksAssignFix>[Armor Racks] Assign</KebabTweaks.Patch.ArmorRacksAssignFix>
+  <KebabTweaks.Patch.ArmorRacksAssignFix>[Armor Racks] Sleep Assign</KebabTweaks.Patch.ArmorRacksAssignFix>
   <KebabTweaks.Patch.ArmorRacksAssignFix.Tooltip>Fixes Armor Racks Set Owner / assign when a colonist is in cryptosleep or another container (pawn.Map is null).</KebabTweaks.Patch.ArmorRacksAssignFix.Tooltip>
 
   <KebabTweaks.Patch.CeRunForCoverDestFix>[CE] Run For Cover Dest</KebabTweaks.Patch.CeRunForCoverDestFix>
@@ -51,11 +51,11 @@
   <KebabTweaks.Patch.GrowerCutTrees.Tooltip>Adds farmer sub-work for cutting trees in growing zones before sowing.</KebabTweaks.Patch.GrowerCutTrees.Tooltip>
 
   <KebabTweaks.Patch.StartingCorpsesNoHaul>Starting Corpses</KebabTweaks.Patch.StartingCorpsesNoHaul>
-  <KebabTweaks.Patch.StartingCorpsesNoHaul.Tooltip>On a new colony map, corpses already on the ground are marked so colonists skip them instead of dragging them from far away. Once per new colony, not when you load a save. By default they are only skipped for hauling.</KebabTweaks.Patch.StartingCorpsesNoHaul.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.Tooltip>On a new colony map, corpses already on the ground are marked so colonists skip them instead of dragging them from far away. Once per new colony, not when you load a save. Default restriction mode: Forbid hauling corpses.</KebabTweaks.Patch.StartingCorpsesNoHaul.Tooltip>
   <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode>Restriction mode</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode>
-  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode1.Tooltip>Colonists will not touch the corpses until you allow them, instead of only skipping hauling.</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode1.Tooltip>
-  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode2.Tooltip>Skip hauling and also forbid the corpses.</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode2.Tooltip>
-  <KebabTweaks.Patch.StartingCorpsesNoHaul.ModeX.Tooltip>Standard behavior</KebabTweaks.Patch.StartingCorpsesNoHaul.ModeX.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode1.Tooltip>Forbid corpses, instead of forbidding corpse hauling.</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode1.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode2.Tooltip>Forbid corpses and forbid hauling corpses.</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode2.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.ModeX.Tooltip>Default restriction mode: Forbid hauling corpses.</KebabTweaks.Patch.StartingCorpsesNoHaul.ModeX.Tooltip>
 
   <KebabTweaks.Patch.IdleErrorWanderFix>Idle Error Wander</KebabTweaks.Patch.IdleErrorWanderFix>
   <KebabTweaks.Patch.IdleErrorWanderFix.Tooltip>Fixes IdleError wait-job errors when lord wander fails.</KebabTweaks.Patch.IdleErrorWanderFix.Tooltip>
@@ -170,6 +170,14 @@
 
   <KebabTweaks.Patch.DevCompleteBill>Dev Complete Bill</KebabTweaks.Patch.DevCompleteBill>
   <KebabTweaks.Patch.DevCompleteBill.Tooltip>Adds a button that finishes a workbench recipe in developer mode.</KebabTweaks.Patch.DevCompleteBill.Tooltip>
+  <KebabTweaks.Patch.CaravanCommonSense>Caravan Common Sense</KebabTweaks.Patch.CaravanCommonSense>
+  <KebabTweaks.CaravanCommonSense.Drop>Add a button to drop items from caravan animals</KebabTweaks.CaravanCommonSense.Drop>
+  <KebabTweaks.CaravanCommonSense.Drop.Tooltip>Adds a Drop items button when colony pack animals are selected. Clicking drops every item in the inventory of the selected animals.</KebabTweaks.CaravanCommonSense.Drop.Tooltip>
+  <KebabTweaks.CaravanCommonSense.Unload>Use colonist inventory when unloading caravan animals</KebabTweaks.CaravanCommonSense.Unload>
+  <KebabTweaks.CaravanCommonSense.Unload.Tooltip>Besides the basic item carry, which uses only the hands, lets pawns use the Combat Extended inventory when carrying items from caravan animals.</KebabTweaks.CaravanCommonSense.Unload.Tooltip>
+  <KebabTweaks.CaravanDropItems>Drop items</KebabTweaks.CaravanDropItems>
+  <KebabTweaks.CaravanDropItems.Desc>Drop every item these colony pack animals are carrying.</KebabTweaks.CaravanDropItems.Desc>
+  <KebabTweaks.CaravanDropItems.Disabled>Nothing to drop.</KebabTweaks.CaravanDropItems.Disabled>
   <KebabTweaks.Patch.PetsSleepWithColonists>[HSK] Pets Sleep With Colonists</KebabTweaks.Patch.PetsSleepWithColonists>
   <KebabTweaks.Patch.PetsSleepWithColonists.Tooltip>Extends the behavior where cats could sleep in a limited way at a colonist's feet. That desire is stronger and covers every smart pet no larger than a dog. The spot they can sleep on is also no longer limited to the foot of the bed.</KebabTweaks.Patch.PetsSleepWithColonists.Tooltip>
   <KebabTweaks.OverlayMaskFlammability.Toggle>Toggle flammability overlay.

@@ -29,7 +29,7 @@
   <KebabTweaks.Patch.CatFloorSleep>[HSK] Cat Floor Sleep</KebabTweaks.Patch.CatFloorSleep>
   <KebabTweaks.Patch.CatFloorSleep.Tooltip>Исправляет конфликты резервации floor LayDown у домашних кошек.</KebabTweaks.Patch.CatFloorSleep.Tooltip>
 
-  <KebabTweaks.Patch.ArmorRacksAssignFix>[Armor Racks] Assign</KebabTweaks.Patch.ArmorRacksAssignFix>
+  <KebabTweaks.Patch.ArmorRacksAssignFix>[Armor Racks] Sleep Assign</KebabTweaks.Patch.ArmorRacksAssignFix>
   <KebabTweaks.Patch.ArmorRacksAssignFix.Tooltip>Исправляет Set Owner / назначение Armor Racks, когда колонист в криптосне или другом контейнере (pawn.Map == null).</KebabTweaks.Patch.ArmorRacksAssignFix.Tooltip>
 
   <KebabTweaks.Patch.CeRunForCoverDestFix>[CE] Run For Cover Dest</KebabTweaks.Patch.CeRunForCoverDestFix>
@@ -51,11 +51,11 @@
   <KebabTweaks.Patch.GrowerCutTrees.Tooltip>Отдельная фермерская под-работа: рубить деревья в зонах выращивания перед посевом.</KebabTweaks.Patch.GrowerCutTrees.Tooltip>
 
   <KebabTweaks.Patch.StartingCorpsesNoHaul>Starting Corpses</KebabTweaks.Patch.StartingCorpsesNoHaul>
-  <KebabTweaks.Patch.StartingCorpsesNoHaul.Tooltip>На карте новой колонии трупы на земле помечаются, чтобы колонисты не таскали их издалека. Один раз для новой колонии, не при загрузке сохранения. По умолчанию их просто не носят на склад.</KebabTweaks.Patch.StartingCorpsesNoHaul.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.Tooltip>На карте новой колонии трупы на земле помечаются, чтобы колонисты не таскали их издалека. Один раз для новой колонии, не при загрузке сохранения. Режим ограничения по умолчанию: Запретить переноску трупов.</KebabTweaks.Patch.StartingCorpsesNoHaul.Tooltip>
   <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode>Режим ограничения</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode>
-  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode1.Tooltip>Вместо этого запретить трупы: колонисты не будут с ними взаимодействовать, пока вы их не разрешите.</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode1.Tooltip>
-  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode2.Tooltip>И не носить на склад, и запретить.</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode2.Tooltip>
-  <KebabTweaks.Patch.StartingCorpsesNoHaul.ModeX.Tooltip>Стандартное поведение</KebabTweaks.Patch.StartingCorpsesNoHaul.ModeX.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode1.Tooltip>Запретить трупы, вместо запрета переноски трупов.</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode1.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode2.Tooltip>Запретить трупы и запретить переноску трупов.</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode2.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.ModeX.Tooltip>Режим ограничения по умолчанию: Запретить переноску трупов.</KebabTweaks.Patch.StartingCorpsesNoHaul.ModeX.Tooltip>
 
   <KebabTweaks.Patch.IdleErrorWanderFix>Idle Error Wander</KebabTweaks.Patch.IdleErrorWanderFix>
   <KebabTweaks.Patch.IdleErrorWanderFix.Tooltip>Исправляет IdleError wait-job, когда wander под lord не находит цель.</KebabTweaks.Patch.IdleErrorWanderFix.Tooltip>
@@ -170,6 +170,14 @@
 
   <KebabTweaks.Patch.DevCompleteBill>Dev Complete Bill</KebabTweaks.Patch.DevCompleteBill>
   <KebabTweaks.Patch.DevCompleteBill.Tooltip>Добавляет кнопку для завершения рецепта в верстаки в режиме разработчика.</KebabTweaks.Patch.DevCompleteBill.Tooltip>
+  <KebabTweaks.Patch.CaravanCommonSense>Caravan Common Sense</KebabTweaks.Patch.CaravanCommonSense>
+  <KebabTweaks.CaravanCommonSense.Drop>Добавить кнопку для сброса вещей с животных каравана</KebabTweaks.CaravanCommonSense.Drop>
+  <KebabTweaks.CaravanCommonSense.Drop.Tooltip>Добавляет кнопку «Сбросить вещи», если выбраны вьючные животные поселения. Нажатие сбрасывает все вещи из инвентаря выделенных животных.</KebabTweaks.CaravanCommonSense.Drop.Tooltip>
+  <KebabTweaks.CaravanCommonSense.Unload>Использовать инвентарь пешек при разгрузке животных каравана</KebabTweaks.CaravanCommonSense.Unload>
+  <KebabTweaks.CaravanCommonSense.Unload.Tooltip>Помимо базовой переноски предметов, где используются только руки, позволяет пешкам использовать инвентарь Combat Extended при переноске вещей от животных каравана.</KebabTweaks.CaravanCommonSense.Unload.Tooltip>
+  <KebabTweaks.CaravanDropItems>Сбросить вещи</KebabTweaks.CaravanDropItems>
+  <KebabTweaks.CaravanDropItems.Desc>Сбросить все вещи, которые несут выбранные вьючные животные поселения.</KebabTweaks.CaravanDropItems.Desc>
+  <KebabTweaks.CaravanDropItems.Disabled>Нечего сбрасывать.</KebabTweaks.CaravanDropItems.Disabled>
   <KebabTweaks.Patch.PetsSleepWithColonists>[HSK] Pets Sleep With Colonists</KebabTweaks.Patch.PetsSleepWithColonists>
   <KebabTweaks.Patch.PetsSleepWithColonists.Tooltip>Расширяет поведение, при котором кошки могли ограниченно спать у ног колониста - это желание увеличено и распространяется на всех умных питомцев размером не больше собаки. Также доступное для сна место больше не ограничивается нижней частью кровати.</KebabTweaks.Patch.PetsSleepWithColonists.Tooltip>
   <KebabTweaks.OverlayMaskFlammability.Toggle>Отображение воспламеняемости.
